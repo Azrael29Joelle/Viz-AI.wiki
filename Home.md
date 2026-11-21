@@ -15,7 +15,7 @@ Our venture: **No Alert Left Unanswered**, an add-on to Viz.ai that escalates un
 | 02 | [[Technological feasibility check|Assignment-02-Technological-Feasibility]] | 2.2 | Literature done; AI check open | #8, #9, #10, #11 |
 | 03 | [[Integrative literature slide|Assignment-03-Integrative-Literature-Slide]] | 2.1, 5 | Done | #5, #6, #7 |
 | 04 | [[Midterm 1: pitch and video|Assignment-04-Midterm-1-Pitch]] | 2.1-2.7 | Submitted; feedback pending | #2, #3, #15-#18, #32 |
-| 05 | [[Vision, mission, values, goals and KPIs|Assignment-05-Vision-Mission-Values-Goals-KPIs]] | 2.3 | Vision + mission done; values open | #28-#31, #16 |
+| 05 | [[Vision, mission, values, goals and KPIs|Assignment-05-Vision-Mission-Values-Goals-KPIs]] | 2.3 | Vision, mission, values done | #28-#31, #16 |
 | – | [[Business model and ROI calculator|Business-Model-and-ROI]] | 3.7, 4 | Drafted | #13, #22 |
 | – | [[Assignment template|Assignment-Template]] | | | |
 

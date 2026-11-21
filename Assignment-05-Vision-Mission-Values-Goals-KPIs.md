@@ -1,6 +1,6 @@
 # Assignment 05: Vision, mission, values, goals and KPIs
 
-**Lecture / file:** lecture 5, "חזון, משימה, ערכים, יעדים ומטרות"  ·  **Rubric:** 2.3  ·  **Status:** Vision and mission done; values open  ·  **Issues:** #28 vision, #29 mission, #30 values, #31 goals and KPIs (slide in #16)
+**Lecture / file:** lecture 5, "חזון, משימה, ערכים, יעדים ומטרות"  ·  **Rubric:** 2.3  ·  **Status:** Vision, mission and values done  ·  **Issues:** #28 vision, #29 mission, #30 values, #31 goals and KPIs (slide in #16)
 
 Full page with the SMART check per objective: [vision-mission-values-goals.md](https://github.com/Azrael29Joelle/Viz-AI/blob/main/docs/vision/vision-mission-values-goals.md)
 
@@ -41,13 +41,13 @@ Hebrew and the 6-component check are in #28.
 Full: we give stroke teams and hospital managers one platform that makes sure every urgent stroke alert reaches a doctor who answers, shows where minutes are lost between arrival and treatment, and lets hospitals test changes in a digital twin before making them, proving the value in minutes and money saved. We build on top of Viz.ai's detection, not in place of it. Hebrew and speaker line in #29.
 
 ## Values
-*#30, Doaa: not started yet. Draft below*
+*#30, Doaa (21 Nov 2026). Team can still review the wording*
 
-1. **Every minute counts**: delay is harm.
-2. **Evidence before claims**: every number has a source, or we say we have none.
-3. **Safety and privacy first**: fictional or public data in the prototype.
-4. **Support clinicians, don't replace them**: the doctor decides; we complement Viz.ai.
-5. **Fair care for every patient**: equal response times across age, sex, language and distance.
+1. **Every Minute Counts**: we focus on reducing delays so stroke patients can receive care as quickly as possible.
+2. **Evidence Before Claims**: we use reliable sources to support our medical and business claims, and are transparent when information is not available.
+3. **Patient Safety and Privacy First**: synthetic or public data for the prototype; real patient data only with the required approval and consent.
+4. **Support Clinicians, Don't Replace Them**: our system helps urgent alerts reach the right doctor on time; it supports doctors and complements Viz.ai.
+5. **Fair Care for Every Patient**: we monitor alert and treatment times across ages, sexes, languages, and locations.
 
 ## Goals, objectives and KPIs
 Timeline follows 2.4/2.5: year 1 build and test, year 2 pilot at one hospital.
