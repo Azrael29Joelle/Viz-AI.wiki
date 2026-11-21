@@ -47,8 +47,16 @@ Rubric 6 grades **fixing the midterm comments** in the final, so log every comme
 ### Comments and fixes
 | # | From | Comment | What we change | Done |
 | --- | --- | --- | --- | --- |
-| 1 | Team 4 | Innovation 4/5: "the technology is already in use" | Make the novelty explicit: the new part is the **closed loop after the alert** (escalation + measurement + simulation + ROI in one system), not the alert itself. Add one "what exists vs what we add" line on the solution slide, link it to the creative-destruction slide (2.2.3), and close #11 (does Viz.ai already escalate?) so we can say it with a source | ☐ |
+| 1 | Team 4 | Innovation 4/5: "the technology is already in use" | Make the novelty explicit: the new part is the **closed loop after the alert** (escalation + measurement + simulation + ROI in one system), not the alert itself. Add one "what exists vs what we add" line on the solution slide, link it to the creative-destruction slide (2.2.3), and close #11 (does Viz.ai already escalate?) so we can say it with a source | ☑ New slide 6 "What's New" added in Canva (21 Nov); #11 still open |
 | 2 | Lecturer | *(not received yet)* | | ☐ |
+
+## Canva changes log
+| Date | Slide | Change |
+| --- | --- | --- |
+| 21 Nov 2026 | 6 What's New | New slide (innovation feedback). Old slides untouched |
+| 21 Nov 2026 | 10 Vision & Goals | New slide (2.3) |
+| 21 Nov 2026 | 11 Business & ROI | New slide (3.7) |
+| 21 Nov 2026 | 14 References (2) | New slide with [8]-[12] |
 
 ## Open items
 - [ ] Paste the lecturer's and students' feedback into the table and into #32
