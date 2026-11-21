@@ -55,8 +55,9 @@ Rubric 6 grades **fixing the midterm comments** in the final, so log every comme
 | --- | --- | --- |
 | 21 Nov 2026 | 6 What's New | New slide (innovation feedback). Old slides untouched |
 | 21 Nov 2026 | 10 Vision & Goals | New slide (2.3) |
-| 21 Nov 2026 | 11 Business & ROI | New slide (3.7) |
-| 21 Nov 2026 | 14 References (2) | New slide with [8]-[12] |
+| 21 Nov 2026 | 11 Our Values | New slide (2.3, Doaa's values #30) |
+| 21 Nov 2026 | 12 Business & ROI | New slide (3.7) |
+| 21 Nov 2026 | 15 References (2) | New slide with [8]-[12] |
 
 ## Open items
 - [ ] Paste the lecturer's and students' feedback into the table and into #32
