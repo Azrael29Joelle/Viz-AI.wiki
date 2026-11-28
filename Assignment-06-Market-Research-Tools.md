@@ -16,7 +16,7 @@ One page posted in the course forum with: the idea, the customer problem **witho
 תכנון כלי מחקר שיווקי – No Alert Left Unanswered
 
 ראש הצוות: ג'ואל
-חברי הצוות: דועא, היבא, קליאו
+חברי הצוות: הבה, דועאא, קליופטרה
 
 ### 1. הרעיון
 שם המיזם: No Alert Left Unanswered
