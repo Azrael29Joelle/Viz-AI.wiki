@@ -1,7 +1,7 @@
 # Assignment 07: PESTLE + SWOT (+ TOWS strategies)
 
 **Lecture / file:** Strategic Planning Methods for Software Engineering Projects (SWOT, PESTLE, sustainability)  ·  **Rubric:** 3.4  ·  **Status:** Drafted
-**Issues:** #19  ·  **Owner(s):** whole team (see the split below)
+**Issues:** #19, #36-#39  ·  **Owner(s):** pick a part below
 
 ## What the lecturer asked
 - **PESTLE** first (external): Political, Economic, Social, Technological, Legal, Environmental/sustainability. Every factor must lead to a question about the product.
@@ -11,13 +11,15 @@
 - Sustainability counts as an engineering consideration.
 - "PESTLE and SWOT are not the end product. They are the basis for choosing a strategy."
 
-## Suggested split (for checking and presenting)
-| Who | Part |
-| --- | --- |
-| Joelle | PESTLE: Legal + Technological; TOWS |
-| Hiba | PESTLE: Political + Economic |
-| Doaa | PESTLE: Social + Environmental; check the sources |
-| Cleo | SWOT strengths/weaknesses vs. competitors; backlog + KPIs |
+## Parts (for checking and presenting)
+Pick an open part: assign yourself on the issue and move it to *In Progress*.
+
+| Issue | Part | Taken by |
+| --- | --- | --- |
+| #36 | PESTLE: Legal + Technological; TOWS | Joelle |
+| #37 | PESTLE: Political + Economic | open |
+| #38 | PESTLE: Social + Environmental; check the sources | open |
+| #39 | SWOT strengths/weaknesses vs. competitors; backlog + KPIs | open |
 
 ## Our answer (in Hebrew)
 
