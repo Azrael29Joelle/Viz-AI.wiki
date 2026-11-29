@@ -12,14 +12,14 @@
 - "PESTLE and SWOT are not the end product. They are the basis for choosing a strategy."
 
 ## Parts (for checking and presenting)
-Pick an open part: assign yourself on the issue and move it to *In Progress*.
+Move your issue to *In Progress* when you start.
 
-| Issue | Part | Taken by |
+| Issue | Part | Who |
 | --- | --- | --- |
 | #36 | PESTLE: Legal + Technological; TOWS | Joelle |
-| #37 | PESTLE: Political + Economic | open |
-| #38 | PESTLE: Social + Environmental; check the sources | open |
-| #39 | SWOT strengths/weaknesses vs. competitors; backlog + KPIs | open |
+| #37 | PESTLE: Political + Economic | Doaa |
+| #38 | PESTLE: Social + Environmental; check the sources | Hiba |
+| #39 | SWOT strengths/weaknesses vs. competitors; backlog + KPIs | Cleo |
 
 ## Our answer (in Hebrew)
 
