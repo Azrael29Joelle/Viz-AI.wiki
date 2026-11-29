@@ -48,14 +48,13 @@ P – פוליטי
 
 E – כלכלי
 - בתי חולים נמצאים תחת לחץ תקציבי ומחסור בכוח אדם.
-- כל דקה של עיכוב בטיפול בשבץ עולה בכסף ובשנות חיים בריאות [8], [9].
-- טיפול מהיר יותר (צנתור) חוסך עלויות לאורך זמן [10].
+- כל דקה של עיכוב בטיפול בשבץ עולה בשנות חיים בריאות ובערך כלכלי (כ-€309 לדקה, NMB) [8], [9]. העלויות עצמן כמעט לא משתנות, כי מטופלים שטופלו מהר יותר חיים יותר שנים [8], [9].
+- טיפול בצנתור, לעומת טיפול בלי צנתור, חוסך כ-£2,297 למטופל על פני 5 שנים (מערכת בריאות ורווחה) [10].
 → השאלה למוצר: האם מחשבון ה-ROI שלנו יכול להראות להנהלה חיסכון ברור?
 
 S – חברתי
-- מחסור בנוירולוגים ובצוות סיעודי.
-- עייפות מהתראות (alarm fatigue): צוות שמקבל יותר מדי התראות מתחיל להתעלם מהן [7].
-- ציבור שמודע יותר לשבץ ולזכויות מטופלים.
+- מחסור בנוירולוגים: בארה"ב נמצא חוסר של כ-11% בנוירולוגים, עם תחזית לעלייה ל-16%–19% עד 2025 [18]. בצוותי שבץ זה אומר פחות רופאים תורנים, ולכן לכל התראה שלא נענתה יש מחיר גבוה יותר. (מחסור בצוות סיעודי: עדיין צריך מקור.)
+- עייפות מהתראות (alarm fatigue): מטא-אנליזה של 15 מחקרים ו-4,084 אחיות טיפול נמרץ מצאה ציון ממוצע של 25.93 בעייפות מהתראות [7]. המחקר עוסק בהתראות של מכשירי ניטור, אבל המנגנון דומה: יותר מדי התראות מובילות להתעלמות.
 → השאלה למוצר: איך נוסיף הסלמה בלי להגדיל את עומס ההתראות על הצוות?
 
 T – טכנולוגי
@@ -79,9 +78,9 @@ L – משפטי
 → השאלה למוצר: איך נגדיר את המערכת כהתראה משנית שאינה מחליפה את Viz.ai ואינה מקבלת החלטה רפואית, ומה מסלול האישור שנצטרך?
 
 E – סביבתי / קיימות
-- דרישה גוברת ל-Green IT ולמדידת צריכת האנרגיה של מערכות ענן.
-- קיימות חברתית: טיפול מהיר יותר פירושו פחות נכות, פחות אשפוז ממושך ופחות עומס על המערכת.
-→ השאלה למוצר: איך נבנה מערכת קלה וחסכונית (מבוססת אירועים, שומרת רק חותמות זמן)?
+- מערכת הבריאות אחראית לכ-4.4% מפליטות גזי החממה בעולם, ודיגיטציה מוסיפה צריכת אנרגיה משלה (שרתים, אחסון, עיבוד) [19]. לכן יש דרישה גוברת ל-Green IT ולמדידת צריכת האנרגיה של מערכות ענן.
+- קיימות חברתית: כל 10 דקות של טיפול מוקדם יותר מוסיפות בממוצע 39 ימי חיים ללא נכות [9]. פחות נכות פירושה פחות אשפוז ממושך ופחות עומס על המערכת.
+→ השאלה למוצר: איך נבנה מערכת קלה וחסכונית (מבוססת אירועים, בלי polling, שומרת רק חותמות זמן)?
 
 ---
 
@@ -181,6 +180,8 @@ WT – אסטרטגיית הגנה (חולשות × איומים)
 [15] Library of Congress, "Israel: Amendment to Privacy Protection Law goes into effect," Global Legal Monitor, Nov. 17, 2025. Available: https://www.loc.gov/item/global-legal-monitor/2025-11-17/israel-amendment-to-privacy-protection-law-goes-into-effect/
 [16] Gibson Dunn, "EU AI Act Omnibus Agreement: Postponed high-risk deadlines," 2026. Available: https://www.gibsondunn.com/eu-ai-act-omnibus-agreement (law-firm summary; verify in the Official Journal).
 [17] Baxter International Inc., "System and method for notification and escalation of medical data," U.S. Patent 8,775,196 B2, Jul. 8, 2014. Available: https://patents.google.com/patent/US8775196B2/en
+[18] T. M. Dall et al., "Supply and demand analysis of the current and future US neurology workforce," Neurology, vol. 81, no. 5, pp. 470–478, 2013, doi: 10.1212/WNL.0b013e318294b1cf.
+[19] "The climate impacts of healthcare digitalization: A scoping review," Digital Health, vol. 11, 2025, doi: 10.1177/20552076251364666 (authors to add).
 
 
 </div>
@@ -189,6 +190,7 @@ WT – אסטרטגיית הגנה (חולשות × איומים)
 Claude (Anthropic) drafted this from the lecture file and our research; the team reviews it. Add a row to Appendix C.
 
 ## Open items
-- [ ] Each owner checks their part and the sources ([7]-[10], [12] are from abstracts)
+- [ ] Each owner checks their part and the sources
+- [x] #38 (Hiba): S + E revised; sources [3], [4], [6]-[10], [12] checked (2026-11-29). Results in the #38 comment. Still open: Koca combined DNT (23.0 min) in the full text, the scale behind Wang's 25.93, authors of [19], a source for the nursing shortage
 - [x] Issue #11 checked against public sources (2026-11-29): no escalation feature found; Baxter patent US 8,775,196 listed as expired. Still to confirm with Viz.ai / USPTO
 - [ ] Turn it into 1-2 slides for Midterm 2
