@@ -17,6 +17,7 @@ Our venture: **No Alert Left Unanswered**, an add-on to Viz.ai that escalates un
 | 04 | [[Midterm 1: pitch and video|Assignment-04-Midterm-1-Pitch]] | 2.1-2.7 | Submitted; feedback pending | #2, #3, #15-#18, #32 |
 | 05 | [[Vision, mission, values, goals and KPIs|Assignment-05-Vision-Mission-Values-Goals-KPIs]] | 2.3 | Vision, mission, values done | #28-#31, #16 |
 | 06 | [[Market research tools: survey, interview, observation|Assignment-06-Market-Research-Tools]] | 3.1 | Drafted; to post on the forum | #14 |
+| 07 | [[PESTLE + SWOT + TOWS strategies|Assignment-07-PESTLE-SWOT]] | 3.4 | Drafted; team to check | #19 |
 | – | [[Business model and ROI calculator|Business-Model-and-ROI]] | 3.7, 4 | Drafted | #13, #22 |
 | – | [[Assignment template|Assignment-Template]] | | | |
 
