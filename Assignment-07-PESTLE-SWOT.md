@@ -109,7 +109,7 @@ E – סביבתי / קיימות
 
 1. **מיקוד באישור קבלה של התראות שבץ.** התוסף מתוכנן להעביר התראה דחופה לגורם הבא בסבב הכוננות כאשר לא התקבל אישור בזמן. Spok ו־TigerConnect כבר מתעדות מנגנוני הסלמה אוטומטיים. הבידול המוצע הוא החיבור בין הסלמת התראת שבץ, מעקב אחר זמני אישור הקבלה וסימולציה של כללי ניתוב [29], [30].
 2. **שילוב של ארבע יכולות בתהליך אחד.** ההסלמה ולוח הבקרה מאפשרים לעקוב אחר התראות שלא אושרו. התאום הדיגיטלי מאפשר להשוות כללי ניתוב, ומחשבון ה־ROI מציג אומדן כלכלי לפי הנחות מפורשות.
-3. **אפשרות לבחון את התהליך בסימולציה.** סימולציית אירועים בדידים שימשה למידול תהליכי טיפול בשבץ [6]. נשתמש בה כדי להשוות כללי הסלמה על נתונים סינתטיים.
+3. **אפשרות לבחון את התהליך בסימולציה.** סימולציית אירועים בדידים שימשה למידול תהליכי טיפול בשבץ: במרכז שבץ בקנדה, שילוב של תשעה שינויים בתהליך קיצר בסימולציה את הזמן מהדלת למחט מ-39.4 ל-23.0 דקות [6]. נשתמש בה כדי להשוות כללי הסלמה על נתונים סינתטיים.
 4. **אב־טיפוס מבוסס תוכנה.** אפשר להדגים את התהליך באמצעות מקור התראות מדומה, ללא רכישת חומרה ייעודית.
 
 **W – חולשות (פנימי)**
@@ -285,7 +285,7 @@ In the table, automatic escalation means passing a stroke alert to the next pers
 **S – Strengths (internal)**
 1. **Focus on acknowledgement of stroke alerts.** The add-on is designed to pass an urgent alert to the next person on call when it is not acknowledged in time. Spok and TigerConnect already document automatic escalation. Our proposed difference is connecting stroke-alert escalation, tracking of acknowledgement times, and simulation of routing rules [29], [30].
 2. **Four capabilities in one workflow.** Escalation and the dashboard track unacknowledged alerts, the digital twin compares routing rules, and the ROI calculator gives a financial estimate based on stated assumptions.
-3. **The process can be tested in simulation.** Discrete-event simulation has been used to model stroke care [6]. We will use it to compare escalation rules on synthetic data.
+3. **The process can be tested in simulation.** Discrete-event simulation has been used to model stroke care: at a Canadian stroke center, combining nine process changes cut simulated door-to-needle time from 39.4 to 23.0 minutes [6]. We will use it to compare escalation rules on synthetic data.
 4. **Software-only prototype.** The workflow can be shown with a simulated alert source, without buying hardware.
 
 **W – Weaknesses (internal)**
@@ -352,7 +352,7 @@ ChatGPT (OpenAI) helped review public competitor documentation and draft the SWO
 - [x] All four parts are in (2026-12-06): #36 Joelle, #37 Doaa (moved from the issue comment into Hebrew + English), #38 Hiba, #39 Cleo. The page now has a full English version under the Hebrew one.
 - [x] Competitor links now use the shared IEEE numbers [20]-[30]; Israeli policy sources [31]-[35] added (EITAN: [35])
 - [x] Wang 2026 [7] full text checked (2026-12-06): 25.93 (95% CI 24.38–27.48) on the ICU Nurses Alarm Fatigue Scale, 0–52, "moderate" (21–32); I² = 99.4%
-- [ ] Koca 2024 [6] full text: combined DNT (23.0 min). The first PDF downloaded was the wrong article; correct one is ScienceDirect S0022510X24005057
+- [x] Koca 2024 [6] full text checked (2026-12-06): in the simulation, all nine process changes combined cut door-to-needle time from 39.36 to 23.00 min (42%, p < 0.001, p. 5); the best single change gave 39.36 to 34.84 min. These are simulated results for one Canadian stroke center, not real patients.
 - [x] #36: claim 1 of US 8,775,196 read (2026-12-06, Google Patents): narrow, pump alarm + patient list UI + timer escalation; status "Expired - Fee Related, expires 2026-02-25"
 - [ ] #36: check the 2026 FDA CDS guidance and the AMAR route
 - [ ] A source for the nursing shortage (S)
