@@ -75,7 +75,7 @@ L – משפטי
   - לכן סביר שגם התוסף שלנו ייבחן כמכשיר רפואי, ולא רק כאפליקציית מסרים.
   - הנחיית ה-FDA לתוכנות תומכות החלטה (CDS) עודכנה ב-2026, ויש לבדוק את הגרסה העדכנית.
 - ה-EU AI Act חל על מערכות AI כמו Viz.ai עצמה. לפי דיווחים, חבילת ה-Digital Omnibus דחתה את חובות "סיכון גבוה" למוצרים כמו מכשירים רפואיים ל-2.8.2028 [16]. לאמת מול הנוסח הרשמי.
-- פטנטים: רעיון ההסלמה (טיימר והעברה לרופא שני) מופיע בפטנט של Baxter מ-2002–2003 (US 8,775,196) [17]. Google Patents מסמן אותו כפקע (Expired – Fee Related, 2026), ויש פרסומים ישנים נוספים על אותו רעיון. ההסלמה הבסיסית נראית חופשית לשימוש, אבל נדרשת בדיקת תביעות על ידי עורך פטנטים.
+- פטנטים: רעיון ההסלמה (טיימר והעברה לרופא שני) מופיע בפטנט של Baxter מ-2002–2003 (US 8,775,196) [17]. Google Patents מסמן אותו כפקע (Expired – Fee Related, 2026), ויש פרסומים ישנים נוספים על אותו רעיון. תביעה 1 צרה: היא דורשת מכשיר רפואי (משאבה) ששולח התראה, מסך רשימת מטופלים עם קישורים צבעוניים לפרטי התראת המשאבה, ורק אז טיימר שמעביר לרופא שני ושומר את ההתראה אצל הראשון [17]. התוסף שלנו מקבל התראת AI על סריקת CT ולא התראת משאבה, ולכן נראה רחוק מהתביעה. ההסלמה הבסיסית נראית חופשית לשימוש, אבל ההכרעה הסופית היא של עורך פטנטים.
 → השאלה למוצר: איך נגדיר את המערכת כהתראה משנית שאינה מחליפה את Viz.ai ואינה מקבלת החלטה רפואית, ומה מסלול האישור שנצטרך?
 
 E – סביבתי / קיימות
@@ -261,7 +261,7 @@ Team leader: Joelle · Team members: Hiba, Doaa, Cleopatra
   - So our add-on will likely be treated as a medical device, not just a messaging app.
   - The FDA guidance on clinical decision support (CDS) software was updated in 2026; we need to check the current version.
 - The EU AI Act applies to AI systems such as Viz.ai itself. Reportedly, the Digital Omnibus package moved the "high-risk" obligations for products such as medical devices to 2 Aug 2028 [16]. To be checked against the official text.
-- **Patents:** the escalation idea (a timer, then forwarding to a second doctor) appears in a Baxter patent filed in 2002–2003 (US 8,775,196) [17]. Google Patents lists it as expired (Expired – Fee Related, 2026), and there are other old publications on the same idea. Basic escalation looks free to use, but a patent attorney should review the claims.
+- **Patents:** the escalation idea (a timer, then forwarding to a second doctor) appears in a Baxter patent filed in 2002–2003 (US 8,775,196) [17]. Google Patents lists it as expired (Expired – Fee Related, 2026), and there are other old publications on the same idea. Claim 1 is narrow: it requires a medical device (an infusion pump) sending the alarm, a patient-list screen with colour-coded links to pump alarm details, and then a timer that escalates to a second clinician while keeping the alert with the first [17]. Our add-on takes an AI alert on a CT scan, not a pump alarm, so it looks far from this claim. Basic escalation looks free to use, but the final call belongs to a patent attorney.
 - → **Question for the product:** how do we define the system as a secondary alert that does not replace Viz.ai and makes no medical decision, and which approval route will we need?
 
 **E – Environmental / sustainability (Hiba, #38)**
@@ -352,7 +352,8 @@ ChatGPT (OpenAI) helped review public competitor documentation and draft the SWO
 - [x] All four parts are in (2026-12-06): #36 Joelle, #37 Doaa (moved from the issue comment into Hebrew + English), #38 Hiba, #39 Cleo. The page now has a full English version under the Hebrew one.
 - [x] Competitor links now use the shared IEEE numbers [20]-[30]; Israeli policy sources [31]-[35] added (EITAN: [35])
 - [ ] Library check (full text): Koca 2024 combined DNT (23.0 min) [6] and the scale behind Wang 2026's 25.93 [7]
-- [ ] #36: read claim 1 of US 8,775,196 on USPTO; check the 2026 FDA CDS guidance and the AMAR route
+- [x] #36: claim 1 of US 8,775,196 read (2026-12-06, Google Patents): narrow, pump alarm + patient list UI + timer escalation; status "Expired - Fee Related, expires 2026-02-25"
+- [ ] #36: check the 2026 FDA CDS guidance and the AMAR route
 - [ ] A source for the nursing shortage (S)
 - [x] #38 (Hiba): S + E revised; sources [3], [4], [6]-[10], [12] checked (2026-11-29). Results in the #38 comment. Still open: Koca combined DNT (23.0 min) in the full text, the scale behind Wang's 25.93, authors of [19], a source for the nursing shortage
 - [x] Issue #11 checked against public sources (2026-11-29): no escalation feature found; Baxter patent US 8,775,196 listed as expired. Still to confirm with Viz.ai / USPTO
