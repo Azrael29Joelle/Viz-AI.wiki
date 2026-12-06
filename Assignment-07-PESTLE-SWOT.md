@@ -73,8 +73,7 @@ L – משפטי
 - רגולציה על תוכנה רפואית:
   - ב-FDA, מערכת שמעבירה התראות לאנשי צוות כ"התראה משנית" כבר אושרה כמכשיר רפואי Class II. דוגמה: TigerConnect Alarm Management, שאושרה ב-30.9.2025 (K243270) כ"מנגנון העברה מקביל ועודף" שאינו מחליף את ההתראה של המכשיר הראשי [14].
   - לכן סביר שגם התוסף שלנו ייבחן כמכשיר רפואי, ולא רק כאפליקציית מסרים.
-  - הנחיית ה-FDA לתוכנות תומכות החלטה (CDS) פורסמה בגרסה סופית מעודכנת בינואר 2026 (6.1, ופורסמה מחדש ב-29.1) והחליפה את גרסת 2022 [35] MobiHealthNews, "A 'gold mine' of data is driving Israel's billion-shekel bet on digital health," 2018. Available: https://www.mobihealthnews.com/content/gold-mine-data-driving-israels-billion-shekel-bet-digital-health
-[36]. היא עוסקת בתוכנה שממליצה לרופא על החלטה. התוסף שלנו לא ממליץ על טיפול אלא מעביר התראה, ולכן הדוגמה הקרובה יותר היא מסלול ה-Class II של TigerConnect [14].
+  - הנחיית ה-FDA לתוכנות תומכות החלטה (CDS) פורסמה בגרסה סופית מעודכנת בינואר 2026 (6.1, ופורסמה מחדש ב-29.1) והחליפה את גרסת 2022 [36]. היא עוסקת בתוכנה שממליצה לרופא על החלטה. התוסף שלנו לא ממליץ על טיפול אלא מעביר התראה, ולכן הדוגמה הקרובה יותר היא מסלול ה-Class II של TigerConnect [14].
   - בישראל, אמ"ר (אגף המכשור הרפואי במשרד הבריאות) מטפל ברישום. אין בחוק הגדרה נפרדת לתוכנה רפואית, והיא נחשבת מכשיר לפי ייעודה. לפי מקורות ייעוץ, הרישום נשען בדרך כלל על אישור קודם במדינת ייחוס (ארה"ב, אירופה, קנדה, אוסטרליה) [37]. לכן הסדר הסביר: FDA או CE קודם, ואז אמ"ר.
 - ה-EU AI Act חל על מערכות AI כמו Viz.ai עצמה. לפי דיווחים, חבילת ה-Digital Omnibus דחתה את חובות "סיכון גבוה" למוצרים כמו מכשירים רפואיים ל-2.8.2028 [16]. לאמת מול הנוסח הרשמי.
 - פטנטים: רעיון ההסלמה (טיימר והעברה לרופא שני) מופיע בפטנט של Baxter מ-2002–2003 (US 8,775,196) [17]. Google Patents מסמן אותו כפקע (Expired – Fee Related, 2026), ויש פרסומים ישנים נוספים על אותו רעיון. תביעה 1 צרה: היא דורשת מכשיר רפואי (משאבה) ששולח התראה, מסך רשימת מטופלים עם קישורים צבעוניים לפרטי התראת המשאבה, ורק אז טיימר שמעביר לרופא שני ושומר את ההתראה אצל הראשון [17]. התוסף שלנו מקבל התראת AI על סריקת CT ולא התראת משאבה, ולכן נראה רחוק מהתביעה. ההסלמה הבסיסית נראית חופשית לשימוש, אבל ההכרעה הסופית היא של עורך פטנטים.
@@ -210,6 +209,7 @@ WT – אסטרטגיית הגנה (חולשות × איומים)
 [32] Government of Israel, "The National Digital Program of the Government of Israel," 2017, sec. "Improve Health by Digital Means."
 [33] Israeli Ministry of Health, "Tenders." Available: https://www.gov.il/he/departments/topics/tenders-sub
 [34] Israeli Ministry of Health, "Ministry of Health Budget Proposal for 2026."
+[35] MobiHealthNews, "A 'gold mine' of data is driving Israel's billion-shekel bet on digital health," 2018. Available: https://www.mobihealthnews.com/content/gold-mine-data-driving-israels-billion-shekel-bet-digital-health
 [36] U.S. FDA, "Clinical Decision Support Software: Guidance for Industry and FDA Staff," final guidance, Jan. 2026. Available: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software
 [37] Emergo by UL, "Medical device registration and approval in Israel" (consultancy source; check AMAR's own pages). Available: https://www.emergobyul.com/services/medical-device-registration-and-approval-israel
 
