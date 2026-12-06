@@ -73,7 +73,9 @@ L – משפטי
 - רגולציה על תוכנה רפואית:
   - ב-FDA, מערכת שמעבירה התראות לאנשי צוות כ"התראה משנית" כבר אושרה כמכשיר רפואי Class II. דוגמה: TigerConnect Alarm Management, שאושרה ב-30.9.2025 (K243270) כ"מנגנון העברה מקביל ועודף" שאינו מחליף את ההתראה של המכשיר הראשי [14].
   - לכן סביר שגם התוסף שלנו ייבחן כמכשיר רפואי, ולא רק כאפליקציית מסרים.
-  - הנחיית ה-FDA לתוכנות תומכות החלטה (CDS) עודכנה ב-2026, ויש לבדוק את הגרסה העדכנית.
+  - הנחיית ה-FDA לתוכנות תומכות החלטה (CDS) פורסמה בגרסה סופית מעודכנת בינואר 2026 (6.1, ופורסמה מחדש ב-29.1) והחליפה את גרסת 2022 [35] MobiHealthNews, "A 'gold mine' of data is driving Israel's billion-shekel bet on digital health," 2018. Available: https://www.mobihealthnews.com/content/gold-mine-data-driving-israels-billion-shekel-bet-digital-health
+[36]. היא עוסקת בתוכנה שממליצה לרופא על החלטה. התוסף שלנו לא ממליץ על טיפול אלא מעביר התראה, ולכן הדוגמה הקרובה יותר היא מסלול ה-Class II של TigerConnect [14].
+  - בישראל, אמ"ר (אגף המכשור הרפואי במשרד הבריאות) מטפל ברישום. אין בחוק הגדרה נפרדת לתוכנה רפואית, והיא נחשבת מכשיר לפי ייעודה. לפי מקורות ייעוץ, הרישום נשען בדרך כלל על אישור קודם במדינת ייחוס (ארה"ב, אירופה, קנדה, אוסטרליה) [37]. לכן הסדר הסביר: FDA או CE קודם, ואז אמ"ר.
 - ה-EU AI Act חל על מערכות AI כמו Viz.ai עצמה. לפי דיווחים, חבילת ה-Digital Omnibus דחתה את חובות "סיכון גבוה" למוצרים כמו מכשירים רפואיים ל-2.8.2028 [16]. לאמת מול הנוסח הרשמי.
 - פטנטים: רעיון ההסלמה (טיימר והעברה לרופא שני) מופיע בפטנט של Baxter מ-2002–2003 (US 8,775,196) [17]. Google Patents מסמן אותו כפקע (Expired – Fee Related, 2026), ויש פרסומים ישנים נוספים על אותו רעיון. תביעה 1 צרה: היא דורשת מכשיר רפואי (משאבה) ששולח התראה, מסך רשימת מטופלים עם קישורים צבעוניים לפרטי התראת המשאבה, ורק אז טיימר שמעביר לרופא שני ושומר את ההתראה אצל הראשון [17]. התוסף שלנו מקבל התראת AI על סריקת CT ולא התראת משאבה, ולכן נראה רחוק מהתביעה. ההסלמה הבסיסית נראית חופשית לשימוש, אבל ההכרעה הסופית היא של עורך פטנטים.
 → השאלה למוצר: איך נגדיר את המערכת כהתראה משנית שאינה מחליפה את Viz.ai ואינה מקבלת החלטה רפואית, ומה מסלול האישור שנצטרך?
@@ -208,7 +210,8 @@ WT – אסטרטגיית הגנה (חולשות × איומים)
 [32] Government of Israel, "The National Digital Program of the Government of Israel," 2017, sec. "Improve Health by Digital Means."
 [33] Israeli Ministry of Health, "Tenders." Available: https://www.gov.il/he/departments/topics/tenders-sub
 [34] Israeli Ministry of Health, "Ministry of Health Budget Proposal for 2026."
-[35] MobiHealthNews, "A 'gold mine' of data is driving Israel's billion-shekel bet on digital health," 2018. Available: https://www.mobihealthnews.com/content/gold-mine-data-driving-israels-billion-shekel-bet-digital-health
+[36] U.S. FDA, "Clinical Decision Support Software: Guidance for Industry and FDA Staff," final guidance, Jan. 2026. Available: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software
+[37] Emergo by UL, "Medical device registration and approval in Israel" (consultancy source; check AMAR's own pages). Available: https://www.emergobyul.com/services/medical-device-registration-and-approval-israel
 
 
 </div>
@@ -259,7 +262,8 @@ Team leader: Joelle · Team members: Hiba, Doaa, Cleopatra
 - **Medical software regulation:**
   - The FDA has already cleared a system that forwards alerts to staff as a "secondary alert" as a Class II medical device: TigerConnect Alarm Management, cleared 30 Sept 2025 (K243270) as a "parallel, redundant forwarding mechanism" that does not replace the primary device's alarm [14].
   - So our add-on will likely be treated as a medical device, not just a messaging app.
-  - The FDA guidance on clinical decision support (CDS) software was updated in 2026; we need to check the current version.
+  - The FDA guidance on clinical decision support (CDS) software was re-issued as a revised final version in January 2026 (6 Jan, re-issued 29 Jan), replacing the 2022 version [36]. It covers software that recommends a decision to a clinician. Our add-on does not recommend treatment; it forwards an alert, so the closer precedent is the TigerConnect Class II route [14].
+  - In Israel, registration goes through AMAR (the Ministry of Health medical device division). Israeli law has no separate definition for medical software; it counts as a device by its intended use. According to consultancy sources, registration usually relies on a prior approval in a reference country (US, EU, Canada, Australia) [37]. So the likely order is FDA or CE first, then AMAR.
 - The EU AI Act applies to AI systems such as Viz.ai itself. Reportedly, the Digital Omnibus package moved the "high-risk" obligations for products such as medical devices to 2 Aug 2028 [16]. To be checked against the official text.
 - **Patents:** the escalation idea (a timer, then forwarding to a second doctor) appears in a Baxter patent filed in 2002–2003 (US 8,775,196) [17]. Google Patents lists it as expired (Expired – Fee Related, 2026), and there are other old publications on the same idea. Claim 1 is narrow: it requires a medical device (an infusion pump) sending the alarm, a patient-list screen with colour-coded links to pump alarm details, and then a timer that escalates to a second clinician while keeping the alert with the first [17]. Our add-on takes an AI alert on a CT scan, not a pump alarm, so it looks far from this claim. Basic escalation looks free to use, but the final call belongs to a patent attorney.
 - → **Question for the product:** how do we define the system as a secondary alert that does not replace Viz.ai and makes no medical decision, and which approval route will we need?
@@ -342,7 +346,7 @@ In the table, automatic escalation means passing a stroke alert to the next pers
 
 **Conclusion:** start with a prototype that escalates urgent alerts not acknowledged in time. In simulation we will test whether escalation improves the on-time acknowledgement rate and how many extra messages it adds for staff.
 
-**References:** the same IEEE numbering as the Hebrew list above and `docs/references.md` in the repo ([3]–[35]).
+**References:** the same IEEE numbering as the Hebrew list above and `docs/references.md` in the repo ([3]–[37]).
 
 ## AI use
 Claude (Anthropic) drafted this from the lecture file and our research; the team reviews it. Add a row to Appendix C.
@@ -354,7 +358,7 @@ ChatGPT (OpenAI) helped review public competitor documentation and draft the SWO
 - [x] Wang 2026 [7] full text checked (2026-12-06): 25.93 (95% CI 24.38–27.48) on the ICU Nurses Alarm Fatigue Scale, 0–52, "moderate" (21–32); I² = 99.4%
 - [x] Koca 2024 [6] full text checked (2026-12-06): in the simulation, all nine process changes combined cut door-to-needle time from 39.36 to 23.00 min (42%, p < 0.001, p. 5); the best single change gave 39.36 to 34.84 min. These are simulated results for one Canadian stroke center, not real patients.
 - [x] #36: claim 1 of US 8,775,196 read (2026-12-06, Google Patents): narrow, pump alarm + patient list UI + timer escalation; status "Expired - Fee Related, expires 2026-02-25"
-- [ ] #36: check the 2026 FDA CDS guidance and the AMAR route
+- [x] #36: 2026 FDA CDS guidance and the AMAR route checked (2026-12-06), refs [36]-[37]. AMAR's own guidance for software still to be read before a real filing
 - [ ] A source for the nursing shortage (S)
 - [x] #38 (Hiba): S + E revised; sources [3], [4], [6]-[10], [12] checked (2026-11-29). Results in the #38 comment. Still open: Koca combined DNT (23.0 min) in the full text, the scale behind Wang's 25.93, authors of [19], a source for the nursing shortage
 - [x] Issue #11 checked against public sources (2026-11-29): no escalation feature found; Baxter patent US 8,775,196 listed as expired. Still to confirm with Viz.ai / USPTO
