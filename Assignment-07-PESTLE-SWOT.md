@@ -55,7 +55,7 @@ E – כלכלי (דועאא, #37; המספרים נבדקו על ידי הבה,
 
 S – חברתי
 - מחסור בנוירולוגים: בארה"ב נמצא חוסר של כ-11% בנוירולוגים, עם תחזית לעלייה ל-16%–19% עד 2025 [18]. בצוותי שבץ זה אומר פחות רופאים תורנים, ולכן לכל התראה שלא נענתה יש מחיר גבוה יותר. (מחסור בצוות סיעודי: עדיין צריך מקור.)
-- עייפות מהתראות (alarm fatigue): מטא-אנליזה של 15 מחקרים ו-4,084 אחיות טיפול נמרץ מצאה ציון ממוצע של 25.93 בעייפות מהתראות [7]. המחקר עוסק בהתראות של מכשירי ניטור, אבל המנגנון דומה: יותר מדי התראות מובילות להתעלמות.
+- עייפות מהתראות (alarm fatigue): מטא-אנליזה של 15 מחקרים ו-4,084 אחיות טיפול נמרץ מצאה ציון ממוצע של 25.93 בעייפות מהתראות, בסולם ICU Nurses Alarm Fatigue Scale שנע בין 0 ל-52. לפי המחברים, זו רמה בינונית (21–32 נקודות), אבל יש לפרש בזהירות כי השונות בין המחקרים גבוהה מאוד (I² = 99.4%) [7]. המחקר עוסק בהתראות של מכשירי ניטור, אבל המנגנון דומה: יותר מדי התראות מובילות להתעלמות.
 → השאלה למוצר: איך נוסיף הסלמה בלי להגדיל את עומס ההתראות על הצוות?
 
 T – טכנולוגי
@@ -241,7 +241,7 @@ Team leader: Joelle · Team members: Hiba, Doaa, Cleopatra
 
 **S – Social (Hiba, #38)**
 - **Neurologist shortage:** a US study found a shortfall of about 11% in neurologists, projected to grow to 16%–19% by 2025 [18]. For stroke teams this means fewer doctors on call, so every unanswered alert costs more. (Nursing shortage: a source is still needed.)
-- **Alarm fatigue:** a meta-analysis of 15 studies and 4,084 ICU nurses found a mean alarm-fatigue score of 25.93 [7]. The study is about monitor alarms, but the mechanism is similar: too many alerts lead to alerts being ignored.
+- **Alarm fatigue:** a meta-analysis of 15 studies and 4,084 ICU nurses found a mean alarm-fatigue score of 25.93 on the ICU Nurses Alarm Fatigue Scale (range 0–52). The authors call this a moderate level (21–32 points), but warn it should be read with caution because the studies differ very widely (I² = 99.4%) [7]. The study is about monitor alarms, but the mechanism is similar: too many alerts lead to alerts being ignored.
 - → **Question for the product:** how do we add escalation without increasing the alert load on staff?
 
 **T – Technological (Joelle, #36)**
@@ -351,7 +351,8 @@ ChatGPT (OpenAI) helped review public competitor documentation and draft the SWO
 ## Open items
 - [x] All four parts are in (2026-12-06): #36 Joelle, #37 Doaa (moved from the issue comment into Hebrew + English), #38 Hiba, #39 Cleo. The page now has a full English version under the Hebrew one.
 - [x] Competitor links now use the shared IEEE numbers [20]-[30]; Israeli policy sources [31]-[35] added (EITAN: [35])
-- [ ] Library check (full text): Koca 2024 combined DNT (23.0 min) [6] and the scale behind Wang 2026's 25.93 [7]
+- [x] Wang 2026 [7] full text checked (2026-12-06): 25.93 (95% CI 24.38–27.48) on the ICU Nurses Alarm Fatigue Scale, 0–52, "moderate" (21–32); I² = 99.4%
+- [ ] Koca 2024 [6] full text: combined DNT (23.0 min). The first PDF downloaded was the wrong article; correct one is ScienceDirect S0022510X24005057
 - [x] #36: claim 1 of US 8,775,196 read (2026-12-06, Google Patents): narrow, pump alarm + patient list UI + timer escalation; status "Expired - Fee Related, expires 2026-02-25"
 - [ ] #36: check the 2026 FDA CDS guidance and the AMAR route
 - [ ] A source for the nursing shortage (S)
