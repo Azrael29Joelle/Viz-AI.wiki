@@ -1,7 +1,7 @@
 # Assignment 07: PESTLE + SWOT (+ TOWS strategies)
 
 **Lecture / file:** Strategic Planning Methods for Software Engineering Projects (SWOT, PESTLE, sustainability)  ·  **Rubric:** 3.4  ·  **Status:** Drafted
-**Issues:** #19, #36-#39  ·  **Owner(s):** pick a part below
+**Issues:** #19, #36-#39  ·  **Owner(s):** Joelle, Doaa, Hiba, Cleo (parts below)  ·  **Languages:** Hebrew + English
 
 ## What the lecturer asked
 - **PESTLE** first (external): Political, Economic, Social, Technological, Legal, Environmental/sustainability. Every factor must lead to a question about the product.
@@ -42,15 +42,16 @@ Move your issue to *In Progress* when you start.
 
 ### שלב 1: ניתוח PESTLE (הסביבה החיצונית)
 
-P – פוליטי
-מדיניות ממשלתית לקידום רפואה דיגיטלית ולקיצור זמני המתנה בבתי חולים. מנגד, החלטות רכש בבתי חולים ציבוריים איטיות, תלויות במכרזים ובתקציב המדינה.
-→ השאלה למוצר: האם נמכור לבית חולים בודד או דרך גוף ארצי (קופה, משרד הבריאות)?
+P – פוליטי (דועאא, #37)
+- תמיכה ממשלתית ברפואה דיגיטלית: ב-25.3.2018 אישרה הממשלה תוכנית לאומית לקידום תחום הבריאות הדיגיטלית (כ-922 מיליון ש"ח לחמש שנים). התוכנית כוללת פיתוח תשתיות ושיתוף מאובטח של מידע רפואי [31], [32]. דוגמה: פרויקט "איתן" של משרד הבריאות, הדור הבא של מערכת "אופק", שמטרתו לשפר את העברת המידע הרפואי בין ארגוני הבריאות [35].
+- רכש בבתי חולים ציבוריים: הכנסת פתרון דיגיטלי חדש לבית חולים ציבורי עשויה לדרוש אישור רכש, הקצאת תקציב, בדיקה טכנית ועמידה בנוהלי הרכש. משרד הבריאות מפרסם מכרזים פומביים לשירותים, לטובין ולמחשוב [33]. לכן תהליך הרכישה מובנה ועשוי להיות ארוך.
+→ השאלה למוצר: האם נפנה לכל בית חולים בנפרד, או נחפש שיתוף פעולה עם ארגון בריאות גדול או גוף ארצי? איך נוכיח את ערך המוצר ונעמוד בדרישות הטכניות והרכש של בתי החולים?
 
-E – כלכלי
-- בתי חולים נמצאים תחת לחץ תקציבי ומחסור בכוח אדם.
-- כל דקה של עיכוב בטיפול בשבץ עולה בשנות חיים בריאות ובערך כלכלי (כ-€309 לדקה, NMB) [8], [9]. העלויות עצמן כמעט לא משתנות, כי מטופלים שטופלו מהר יותר חיים יותר שנים [8], [9].
-- טיפול בצנתור, לעומת טיפול בלי צנתור, חוסך כ-£2,297 למטופל על פני 5 שנים (מערכת בריאות ורווחה) [10].
-→ השאלה למוצר: האם מחשבון ה-ROI שלנו יכול להראות להנהלה חיסכון ברור?
+E – כלכלי (דועאא, #37; המספרים נבדקו על ידי הבה, #38)
+- תקציב ומחסור בכוח אדם: בתי חולים צריכים לאזן בין משאבים מוגבלים לבין טיפול בזמן. תקציב משרד הבריאות נקבע במסגרת תקציב המדינה [34]. זמינות הצוות וארגון התורנויות משפיעים על מהירות אישור הקבלה של התראות שבץ. לכן הפתרון צריך להיות זול, קל לשילוב ולא להוסיף עומס על הצוות.
+- הערך הכלכלי של טיפול מהיר: מודל הולנדי מצא שצנתור (EVT) מוקדם יותר בדקה אחת קשור לתועלת כספית נטו (NMB) חציונית של €309 ול-1.3 ימי חיים נוספים ללא נכות, בעוד העלויות המצטברות על פני חמש שנים כמעט לא השתנו [8]. מודל אמריקאי מצא שכל 10 דקות של צנתור מוקדם יותר מעלות את ה-NMB ב-$10,593 (מנקודת המבט של מערכת הבריאות) ומוסיפות בממוצע 39 ימי חיים ללא נכות [9].
+- צנתור וחיסכון לטווח ארוך: מחקר בריטי מ-2026 העריך שצנתור חוסך בממוצע £2,297 למטופל על פני חמש שנים לעומת טיפול רגיל (מערכת בריאות ורווחה) [10]. זה מראה את הערך של טיפול יעיל בשבץ, אבל זה לא חיסכון שהתוכנה שלנו יוצרת ישירות.
+→ השאלה למוצר: האם מחשבון ה-ROI יכול לעזור להנהלה להעריך את הערך של קיצור עיכובים בתגובה להתראות ובטיפול, ובמקביל להביא בחשבון את עלויות ההטמעה, השילוב, ההדרכה, התחזוקה והרישוי?
 
 S – חברתי
 - מחסור בנוירולוגים: בארה"ב נמצא חוסר של כ-11% בנוירולוגים, עם תחזית לעלייה ל-16%–19% עד 2025 [18]. בצוותי שבץ זה אומר פחות רופאים תורנים, ולכן לכל התראה שלא נענתה יש מחיר גבוה יותר. (מחסור בצוות סיעודי: עדיין צריך מקור.)
@@ -97,16 +98,16 @@ E – סביבתי / קיימות
 
 בטבלה, הסלמה אוטומטית פירושה העברת התראת שבץ לגורם הבא בסבב הכוננות כאשר לא התקבל אישור מפורש בתוך פרק זמן מוגדר. הסימון ״לא אומת״ מתייחס לתיעוד הציבורי שנבדק. יכולת זו עדיין טעונה אימות מול הספקים, ובפרט מול Viz.ai (Issue #11).
 
-**מקורות לטבלה**
+**מקורות לטבלה (קליופטרה, #39)**
 
-- Viz.ai: [התראות והודעות לצוות](https://www.viz.ai/wp-content/uploads/2023/09/Enabling_Faster_Care_Coordination_for_Vascular_Care_Teams.pdf), [Viz Analytics](https://www.viz.ai/data-sheets/pager-link-analytics-extended-stroke-workflow-brochure).
-- RapidAI: [Rapid Workflow for Stroke ו־RapidAI Insights](https://www.rapidai.com/hubfs/Events/RapidAI_Brochure_071822_A4.pdf#page=5).
-- Brainomix: [התראות לנייד](https://www.brainomix.com/content-hub/docs/triage-stroke-fda-clearance), [צ׳אט לפי מקרה](https://www.brainomix.com/media/fvnctbbw/e-aspects-user-manual-v120-uk.pdf#page=15), [Vantage Analytics](https://www.brainomix.com/support/trust-center/faq).
-- Aidoc: [התראות שבץ](https://www.aidoc.com/about/news/aidoc-and-icometrix-stroke-care-coordination/), [תקשורת ותיאום צוות](https://www.aidoc.com/platform/care-coordination/), [Aidoc Analytics](https://www.aidoc.com/learn/product-information/introducing-aidoc-analytics/).
+- Viz.ai: התראות והודעות לצוות [20], Viz Analytics [21].
+- RapidAI: Rapid Workflow for Stroke ו־RapidAI Insights [22].
+- Brainomix: התראות לנייד [23], צ׳אט לפי מקרה [24], Vantage Analytics [25].
+- Aidoc: התראות שבץ [26], תקשורת ותיאום צוות [27], Aidoc Analytics [28].
 
 **S – חוזקות (פנימי)**
 
-1. **מיקוד באישור קבלה של התראות שבץ.** התוסף מתוכנן להעביר התראה דחופה לגורם הבא בסבב הכוננות כאשר לא התקבל אישור בזמן. Spok ו־TigerConnect כבר מתעדות מנגנוני הסלמה אוטומטיים. הבידול המוצע הוא החיבור בין הסלמת התראת שבץ, מעקב אחר זמני אישור הקבלה וסימולציה של כללי ניתוב. [Spok](https://www.spok.com/solutions/emergency-notification/), [TigerConnect](https://tigerconnect.com/products/alarm-management/).
+1. **מיקוד באישור קבלה של התראות שבץ.** התוסף מתוכנן להעביר התראה דחופה לגורם הבא בסבב הכוננות כאשר לא התקבל אישור בזמן. Spok ו־TigerConnect כבר מתעדות מנגנוני הסלמה אוטומטיים. הבידול המוצע הוא החיבור בין הסלמת התראת שבץ, מעקב אחר זמני אישור הקבלה וסימולציה של כללי ניתוב [29], [30].
 2. **שילוב של ארבע יכולות בתהליך אחד.** ההסלמה ולוח הבקרה מאפשרים לעקוב אחר התראות שלא אושרו. התאום הדיגיטלי מאפשר להשוות כללי ניתוב, ומחשבון ה־ROI מציג אומדן כלכלי לפי הנחות מפורשות.
 3. **אפשרות לבחון את התהליך בסימולציה.** סימולציית אירועים בדידים שימשה למידול תהליכי טיפול בשבץ [6]. נשתמש בה כדי להשוות כללי הסלמה על נתונים סינתטיים.
 4. **אב־טיפוס מבוסס תוכנה.** אפשר להדגים את התהליך באמצעות מקור התראות מדומה, ללא רכישת חומרה ייעודית.
@@ -123,7 +124,7 @@ E – סביבתי / קיימות
 O – הזדמנויות (חיצוני, מתוך ה-PESTLE)
 1. (E) לחץ תקציבי: בתי חולים מחפשים כלים שחוסכים זמן וכסף [8]–[10].
 2. (T) אימוץ מהיר של כלי AI ותקן FHIR שמקל על חיבור.
-3. (P) מדיניות לקידום רפואה דיגיטלית ומדדי איכות לזמני טיפול [12].
+3. (P) מדיניות לקידום רפואה דיגיטלית [31] ומדדי איכות לזמני טיפול [12].
 4. (S) מודעות גוברת לעייפות מהתראות: יש ביקוש להתראות חכמות ולא רק ליותר התראות [7].
 
 T – איומים (חיצוני, מתוך ה-PESTLE)
@@ -132,7 +133,7 @@ T – איומים (חיצוני, מתוך ה-PESTLE)
 3. (L) סביר שנידרש לאישור FDA כמכשיר Class II, כמו מערכות העברת התראות דומות [14], ולעמוד בתיקון 13 לחוק הפרטיות [15]. זה יאט את הכניסה לשוק ויעלה את העלות.
 4. (L) פטנטים: הפטנט הבסיסי (US 8,775,196) מסומן כפקע [17], אבל ייתכנו פטנטים חדשים יותר על מימושים ספציפיים.
 5. (S) עייפות מהתראות: אם ההסלמה לא תכוונן נכון, היא תוסיף רעש [7].
-6. (P/E) רכש איטי בבתי חולים ציבוריים.
+6. (P/E) רכש איטי בבתי חולים ציבוריים [33].
 7. (T) מתקפות סייבר על בתי חולים.
 
 ---
@@ -201,17 +202,158 @@ WT – אסטרטגיית הגנה (חולשות × איומים)
 [16] Gibson Dunn, "EU AI Act Omnibus Agreement: Postponed high-risk deadlines," 2026. Available: https://www.gibsondunn.com/eu-ai-act-omnibus-agreement (law-firm summary; verify in the Official Journal).
 [17] Baxter International Inc., "System and method for notification and escalation of medical data," U.S. Patent 8,775,196 B2, Jul. 8, 2014. Available: https://patents.google.com/patent/US8775196B2/en
 [18] T. M. Dall et al., "Supply and demand analysis of the current and future US neurology workforce," Neurology, vol. 81, no. 5, pp. 470–478, 2013, doi: 10.1212/WNL.0b013e318294b1cf.
-[19] "The climate impacts of healthcare digitalization: A scoping review," Digital Health, vol. 11, 2025, doi: 10.1177/20552076251364666 (authors to add).
+[19] Nissinen et al., "The climate impacts of healthcare digitalization: A scoping review," Digital Health, vol. 11, 2025, doi: 10.1177/20552076251364666.
+[20]–[30] מקורות המתחרים (Viz.ai, RapidAI, Brainomix, Aidoc, Spok, TigerConnect), הרשימה המלאה ב-docs/references.md.
+[31] Israeli Ministry of Health, "The Government has Approved a National Program for Promoting the Digital Health Field," Mar. 25, 2018. Available: https://www.gov.il/en/pages/25032018_2
+[32] Government of Israel, "The National Digital Program of the Government of Israel," 2017, sec. "Improve Health by Digital Means."
+[33] Israeli Ministry of Health, "Tenders." Available: https://www.gov.il/he/departments/topics/tenders-sub
+[34] Israeli Ministry of Health, "Ministry of Health Budget Proposal for 2026."
+[35] MobiHealthNews, "A 'gold mine' of data is driving Israel's billion-shekel bet on digital health," 2018. Available: https://www.mobihealthnews.com/content/gold-mine-data-driving-israels-billion-shekel-bet-digital-health
 
 
 </div>
+
+## Our answer (in English)
+
+**PESTLE and SWOT analysis: No Alert Left Unanswered**
+Team leader: Joelle · Team members: Hiba, Doaa, Cleopatra
+
+**The venture:** an add-on to Viz.ai, a system that detects a suspected stroke on a CT scan and alerts the team. The add-on:
+- automatically passes an unanswered alert to the next doctor on the on-call list
+- shows on a dashboard where minutes are lost between the patient's arrival and treatment
+- simulates the hospital (a digital twin) to test changes before they are made
+- turns the minutes saved into money (an ROI calculator)
+
+**The process (from the lecture):** PESTLE → opportunities and threats → SWOT → TOWS cross-strategies → development tasks → KPIs.
+
+### Step 1: PESTLE (the external environment)
+
+**P – Political (Doaa, #37)**
+- **Government support for digital health:** on 25 March 2018 the government approved a national program to promote digital health (about NIS 922 million over five years). It includes building infrastructure and the secure sharing of medical data [31], [32]. One example is the Ministry of Health's EITAN project, the next generation of the OFEK system, which aims to improve how medical data moves between healthcare organizations [35].
+- **Public hospital procurement:** bringing a new digital solution into a public hospital may need procurement approval, a budget, a technical review and compliance with purchasing rules. The Ministry of Health publishes public tenders for services, goods and computing [33], so buying is structured and can be slow.
+- → **Question for the product:** do we approach each hospital separately, or look for a partnership with a large health organization or national body? How do we prove the product's value and meet hospitals' technical and procurement requirements?
+
+**E – Economic (Doaa, #37; figures checked by Hiba, #38)**
+- **Budget and staffing:** hospitals must balance limited resources against timely care. The Ministry of Health budget is set within the state budget [34]. Staff availability and how on-call teams are organized affect how quickly stroke alerts are acknowledged. The solution must therefore be affordable, easy to integrate and must not add to the staff's workload.
+- **The value of faster treatment:** a Dutch model found that endovascular treatment (EVT) one minute earlier was linked to a median net monetary benefit (NMB) of €309 and 1.3 extra days of disability-free life, while five-year costs stayed about the same [8]. A US model found that every 10 minutes of earlier thrombectomy raised NMB by $10,593 (healthcare perspective) and added on average 39 days of disability-free life [9].
+- **Thrombectomy and long-term savings:** a 2026 UK study estimated average savings of £2,297 per patient over five years with thrombectomy compared with standard care (health and social care perspective) [10]. This shows the value of effective stroke treatment, but it is not a saving our software creates directly.
+- → **Question for the product:** can the ROI calculator help managers estimate the value of shorter alert-response and treatment delays, while also counting the costs of implementation, integration, training, maintenance and licensing?
+
+**S – Social (Hiba, #38)**
+- **Neurologist shortage:** a US study found a shortfall of about 11% in neurologists, projected to grow to 16%–19% by 2025 [18]. For stroke teams this means fewer doctors on call, so every unanswered alert costs more. (Nursing shortage: a source is still needed.)
+- **Alarm fatigue:** a meta-analysis of 15 studies and 4,084 ICU nurses found a mean alarm-fatigue score of 25.93 [7]. The study is about monitor alarms, but the mechanism is similar: too many alerts lead to alerts being ignored.
+- → **Question for the product:** how do we add escalation without increasing the alert load on staff?
+
+**T – Technological (Joelle, #36)**
+- AI tools for stroke detection are already in use and shorten treatment times [3], [4].
+- The HL7 FHIR standard lets hospital systems connect.
+- Push notifications, secure cloud and discrete-event simulation (DES) in Python are mature technologies [6].
+- Escalating an unanswered alert already exists: clinical communication platforms such as Spok and TigerConnect pass an unacknowledged alert to the next person after a set time [13], [14]. So escalation itself is not an invention. Our value is in connecting it to the AI stroke alert, and in the dashboard and simulation around it.
+- Cyber threats against hospitals are growing.
+- → **Question for the product:** can we connect to several alert systems, not only Viz.ai, and what advantage do we have over the existing communication platforms?
+
+**L – Legal (Joelle, #36)**
+- **Privacy:**
+  - Israel's Amendment 13 to the Privacy Protection Law took effect on 14 Aug 2025. Medical data is "information of special sensitivity", and a database that processes it may need a privacy protection officer [15].
+  - HIPAA applies in the US, GDPR in Europe.
+- **Medical software regulation:**
+  - The FDA has already cleared a system that forwards alerts to staff as a "secondary alert" as a Class II medical device: TigerConnect Alarm Management, cleared 30 Sept 2025 (K243270) as a "parallel, redundant forwarding mechanism" that does not replace the primary device's alarm [14].
+  - So our add-on will likely be treated as a medical device, not just a messaging app.
+  - The FDA guidance on clinical decision support (CDS) software was updated in 2026; we need to check the current version.
+- The EU AI Act applies to AI systems such as Viz.ai itself. Reportedly, the Digital Omnibus package moved the "high-risk" obligations for products such as medical devices to 2 Aug 2028 [16]. To be checked against the official text.
+- **Patents:** the escalation idea (a timer, then forwarding to a second doctor) appears in a Baxter patent filed in 2002–2003 (US 8,775,196) [17]. Google Patents lists it as expired (Expired – Fee Related, 2026), and there are other old publications on the same idea. Basic escalation looks free to use, but a patent attorney should review the claims.
+- → **Question for the product:** how do we define the system as a secondary alert that does not replace Viz.ai and makes no medical decision, and which approval route will we need?
+
+**E – Environmental / sustainability (Hiba, #38)**
+- Healthcare causes about 4.4% of global greenhouse-gas emissions, and digitalization adds its own energy use (servers, storage, processing) [19]. There is growing demand for Green IT and for measuring the energy use of cloud systems.
+- **Social sustainability:** every 10 minutes of earlier treatment adds on average 39 days of disability-free life [9]. Less disability means fewer long hospital stays and less load on the system.
+- → **Question for the product:** how do we build a light, efficient system (event-driven, no polling, storing only timestamps)?
+
+### Step 2: SWOT matrix
+
+**Competitor comparison from public documentation (Cleo, #39)**
+
+| Competitor | Alerts | Team messaging | Automatic escalation without acknowledgement | Dashboard / analytics |
+| --- | --- | --- | --- | --- |
+| Viz.ai | Suspected-stroke alerts [20] | Direct and group messages [20] | Not verified | Viz Analytics for stroke program metrics [21] |
+| RapidAI | Real-time alerts on new cases [22] | In-app messaging [22] | Not verified | RapidAI Insights for operational and clinical metrics [22] |
+| Brainomix | Mobile alerts for suspected large vessel occlusion or intracranial haemorrhage [23] | Case-based chat [24] | Not verified | Brainomix 360 Vantage for network-level metrics [25] |
+| Aidoc | Team alerts within the stroke solution [26] | Cross-team communication on mobile and desktop [27] | Not verified | Aidoc Analytics for usage and AI performance [28] |
+
+In the table, automatic escalation means passing a stroke alert to the next person on call when no explicit acknowledgement arrives within a set time. "Not verified" refers to the public documentation we checked. This still has to be confirmed with the vendors, especially Viz.ai (issue #11).
+
+**S – Strengths (internal)**
+1. **Focus on acknowledgement of stroke alerts.** The add-on is designed to pass an urgent alert to the next person on call when it is not acknowledged in time. Spok and TigerConnect already document automatic escalation. Our proposed difference is connecting stroke-alert escalation, tracking of acknowledgement times, and simulation of routing rules [29], [30].
+2. **Four capabilities in one workflow.** Escalation and the dashboard track unacknowledged alerts, the digital twin compares routing rules, and the ROI calculator gives a financial estimate based on stated assumptions.
+3. **The process can be tested in simulation.** Discrete-event simulation has been used to model stroke care [6]. We will use it to compare escalation rules on synthetic data.
+4. **Software-only prototype.** The workflow can be shown with a simulated alert source, without buying hardware.
+
+**W – Weaknesses (internal)**
+1. No clinical or regulatory expert on the team.
+2. No partner hospital or real data yet. First tests will use synthetic data.
+3. Connecting to a live environment depends on access to the vendors' interfaces and on their support for alert and acknowledgement events. This access and these capabilities are not yet verified.
+4. As a student team, development resources are limited and there is no pilot funding yet.
+5. Our assessment of the difference is based on public documentation. Competitor capabilities and hospital settings must be verified directly.
+
+**O – Opportunities (external, from the PESTLE)**
+1. (E) Budget pressure: hospitals look for tools that save time and money [8]–[10].
+2. (T) Fast adoption of AI tools, and FHIR makes integration easier.
+3. (P) Policy that promotes digital health [31], and quality metrics for treatment times [12].
+4. (S) Growing awareness of alarm fatigue: demand for smarter alerts, not just more alerts [7].
+
+**T – Threats (external, from the PESTLE)**
+1. Viz.ai, RapidAI, Brainomix and Aidoc could add escalation themselves.
+2. (T) Clinical communication platforms (Spok, TigerConnect, Stryker's Vocera) already escalate unanswered alerts and are already installed in many hospitals [13], [14].
+3. (L) We will likely need FDA clearance as a Class II device, like similar alert-forwarding systems [14], and must comply with Amendment 13 [15]. This slows market entry and raises costs.
+4. (L) Patents: the basic patent (US 8,775,196) is listed as expired [17], but newer patents on specific implementations may exist.
+5. (S) Alarm fatigue: badly tuned escalation adds noise [7].
+6. (P/E) Slow procurement in public hospitals [33].
+7. (T) Cyber attacks on hospitals.
+
+### TOWS matrix: cross-strategies
+
+- **SO, growth (strengths × opportunities):** use the ROI calculator and the digital twin to show management, before purchase, how many minutes and how much money will be saved. This answers the budget pressure (O1) with our unique combination (S2).
+- **ST, resilience (strengths × threats):** build the product as a neutral layer that connects through FHIR to any alert system (Viz.ai, RapidAI and others), not only Viz.ai. Against the communication platforms (T2) we will not compete on sending the message itself. We can use them as the delivery channel and focus on what they lack: the stroke timeline, the dashboard, the digital twin and ROI. So even if a competitor adds its own escalation (T1, T2), our value remains. In parallel we will confirm the patent has expired and ask for a professional patent review (T4).
+- **WO, improvement (weaknesses × opportunities):** overcome the lack of expertise and data (W1, W2) by partnering with hospital innovation centers and stroke coordinators. Start with a pilot on synthetic data and simulation, and move to real data only after approval.
+- **WT, defence (weaknesses × threats):** to reduce regulatory risk without an expert on the team (W1 × T3), version 1 will be defined as a "secondary alert", like systems already cleared [14]:
+  - It does not replace or change the Viz.ai alert.
+  - It does not diagnose or recommend treatment; the medical decision stays with the doctor.
+  - It stores only timestamps and roles, with no images and no patient details.
+  - Before the pilot we will consult a regulatory adviser on the approval route (FDA, AMAR in Israel, CE in Europe) and on Amendment 13 requirements.
+
+### Step 3: Actionable steps (backlog)
+
+| Priority | Task | Done when |
+| --- | --- | --- |
+| 1 | Define a common event format and build an adapter for a simulated alert source (ST). Check with vendors which alert and acknowledgement events their interfaces expose and whether they support FHIR. | The prototype receives an alert and an acknowledgement and links them by an internal event ID. |
+| 2 | Build escalation for urgent alerts with a configurable wait time and on-call order, duplicate prevention and logging of delivery failures (T5). | In simulation, a timely acknowledgement cancels escalation. Without one, the alert is passed once to the next person in the on-call order. |
+| 3 | Privacy by default: log only an internal event ID, timestamps, role and status, with encryption and access control (WT). | The KPIs can be computed from the synthetic event log without storing images or patient identifiers. |
+| 4 | Build event-driven processing, a dashboard and a simulation comparing a baseline scenario with an escalation scenario (S2, sustainability). | Both scenarios use the same synthetic data. The dashboard shows acknowledgement times and message load for each. |
+| 5 | Prepare a first scenario-based ROI report (SO). | The report shows the change in acknowledgement times measured in simulation and lists the assumptions behind the financial estimate. |
+
+**KPIs**
+
+| KPI | How it is measured |
+| --- | --- |
+| Acknowledgement rate within X minutes | Urgent alerts explicitly acknowledged within X minutes of receipt, divided by all urgent alerts received. X is set before the simulation runs. |
+| Time to acknowledgement | Median and 90th percentile of time from receipt to acknowledgement among acknowledged alerts, plus the share still unacknowledged at the end of the measurement window. |
+| Message load | Total messages to staff and escalation messages, per 100 urgent alerts and per shift, compared between the two scenarios. |
+| Progress to pilot | Number of hospitals where a pilot has actually started. |
+
+**Conclusion:** start with a prototype that escalates urgent alerts not acknowledged in time. In simulation we will test whether escalation improves the on-time acknowledgement rate and how many extra messages it adds for staff.
+
+**References:** the same IEEE numbering as the Hebrew list above and `docs/references.md` in the repo ([3]–[35]).
 
 ## AI use
 Claude (Anthropic) drafted this from the lecture file and our research; the team reviews it. Add a row to Appendix C.
 ChatGPT (OpenAI) helped review public competitor documentation and draft the SWOT strengths and weaknesses, backlog tasks, and KPIs for issue #39.
 
 ## Open items
-- [ ] Each owner checks their part and the sources
+- [x] All four parts are in (2026-12-06): #36 Joelle, #37 Doaa (moved from the issue comment into Hebrew + English), #38 Hiba, #39 Cleo. The page now has a full English version under the Hebrew one.
+- [x] Competitor links now use the shared IEEE numbers [20]-[30]; Israeli policy sources [31]-[35] added (EITAN: [35])
+- [ ] Library check (full text): Koca 2024 combined DNT (23.0 min) [6] and the scale behind Wang 2026's 25.93 [7]
+- [ ] #36: read claim 1 of US 8,775,196 on USPTO; check the 2026 FDA CDS guidance and the AMAR route
+- [ ] A source for the nursing shortage (S)
 - [x] #38 (Hiba): S + E revised; sources [3], [4], [6]-[10], [12] checked (2026-11-29). Results in the #38 comment. Still open: Koca combined DNT (23.0 min) in the full text, the scale behind Wang's 25.93, authors of [19], a source for the nursing shortage
 - [x] Issue #11 checked against public sources (2026-11-29): no escalation feature found; Baxter patent US 8,775,196 listed as expired. Still to confirm with Viz.ai / USPTO
 - [ ] Turn it into 1-2 slides for Midterm 2
