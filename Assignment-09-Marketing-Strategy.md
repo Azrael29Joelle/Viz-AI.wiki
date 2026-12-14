@@ -1,0 +1,329 @@
+# Assignment 09: Marketing strategy (competitors, BCG, chasm, Lean Canvas)
+
+**Lecture / file:** "מאסטרטגיה לשיווק טכנולוגי"  ·  **Rubric:** 3.2, 3.3, 3.5, 3.6, 3.7  ·  **Due:** 27 Dec 2026  ·  **Status:** First draft, each owner checks their part
+**Issues:** #44-#47 (also #12, #20, #21, #23)  ·  **Languages:** Hebrew + English
+
+## What the lecturer asked
+- Consumer vs. customer, segmentation (4 conditions), business model, **competitor comparison table**.
+- Marketing mix: 4P and 7P.
+- Product life cycle and **BCG: place our product, justified with market-growth data from the trends we analyzed**.
+- **Define who the Innovators are, and the strategy to convince the Early Majority** (crossing the chasm).
+- **Lean Canvas, connected to Architecture Decisions.** The Solution block is an MVP, not a full system.
+
+## Parts (for checking and presenting)
+
+| Issue | Part | Who |
+| --- | --- | --- |
+| #44 | 1 Consumer/customer, 2 Segmentation, 3 Business model, 5 Marketing mix | Cleo |
+| #45 | 4 Competitors, 6 Life cycle + BCG, 7 Innovators and the chasm | Doaa |
+| #47 | 8 Lean Canvas | Joelle |
+| #46 | 9 Lean Canvas → architecture decisions | Hiba |
+
+## Our answer (in Hebrew)
+
+<div dir="rtl">
+
+אסטרטגיית שיווק – No Alert Left Unanswered
+
+המשפט המרכזי: הסלמת התראות כבר קיימת בשוק. מה שאנחנו מציעים הוא לבדוק את כללי ההסלמה של בית החולים בסימולציה לפני שמפעילים אותם, ולהוכיח בדקות מה השתנה.
+
+### 1. צרכן מול לקוח (קליאו, #44)
+
+| תפקיד | מי זה אצלנו | מה חשוב לו |
+| --- | --- | --- |
+| צרכן (משתמש) | רופא שבץ תורן, אחות מיון, רכזת שבץ | התראה אחת ברורה, בלי רעש נוסף |
+| לקוח (משלם) | הנהלת בית החולים או רשת בתי החולים | ערך מוכח, סיכון נמוך, מחיר ברור |
+| משפיעים על ההחלטה | מנהל יחידת השבץ, מחלקת מחשוב, רכש | חיבור פשוט, אבטחת מידע, עמידה בנהלים |
+| נהנה בסוף | המטופל | פחות דקות עד הטיפול |
+
+המשמעות: הרופא לא משלם וההנהלה לא מקבלת את ההתראות. לכן המסר לרופא הוא "לא תישאר לבד עם התראה", והמסר להנהלה הוא "נראה לך איפה אובדות הדקות".
+
+### 2. פילוח שוק (קליאו, #44)
+
+השוק הוא ארגוני, ולכן פילחנו לפי סוג המרכז, גודל ומיקום.
+
+| תנאי לפילוח יעיל | א. מרכזי צנתור (hub) | ב. בתי חולים בלי צנתור (spoke) | ג. רשתות וגופים ארציים |
+| --- | --- | --- | --- |
+| בר מדידה | 11 מרכזים בישראל [42] | בארה"ב 2,038 בתי חולים הוסמכו כמרכז שבץ ראשוני ומעלה, כולל מרכזי צנתור [41] | מעט גופים: משרד הבריאות, קופות, רשתות |
+| נגישות | גבוהה: מעט מנהלי יחידות, כנסים מקצועיים | בינונית: דרך המרכז שאליו הם מעבירים חולים | נמוכה: מכרזים ותהליך ארוך |
+| רווחיות | בישראל לבד קטנה: 11 × €40,000 = €440,000 בשנה | גדולה בחו"ל: 2,038 × €40,000 ≈ €81.5 מיליון בשנה (תקרה תיאורטית) | חוזה אחד גדול, אבל לא ודאי |
+| בר ביצוע | כן, לשם מכוון הפיילוט | כן, אחרי שיש מרכז ממליץ | בהמשך |
+
+שוק היעד הראשון: פלח א', מרכזי צנתור. ישראל היא שוק להוכחה, לא שוק שמספיק לרווח. €40,000 הוא מחיר טיוטה שלנו, לא מחיר שנבדק.
+
+למה הבעיה אמיתית בישראל (מבקר המדינה, יולי 2024 [42]):
+- כ-18,400 מקרי שבץ ב-2020, ומחסור של 36% בנוירולוגים בבתי חולים (2024).
+- בשישה מתוך 11 מרכזי הצנתור יש מומחה אחד בלבד.
+- זמן ההעברה החציוני ממיון של בית חולים בלי צנתור לבית חולים עם צנתור היה 174–192 דקות, מול המלצה של 120.
+- כמחצית מהחולים שהועברו לצנתור ב-2019–2021 לא עברו אותו, בעיקר כי חלון הזמן נסגר.
+
+שימו לב: הדוח לא מודד התראות שלא נענו. הוא מראה שהדקות אובדות, לא שהסיבה היא התראה ללא מענה.
+
+### 3. מודל עסקי (קליאו, #44)
+
+B2B: מוכרים מנוי שנתי לארגון (בית חולים). זה לא B2C כי המטופל לא קונה ולא משתמש, ולא B2B2C כי אין צרכן פרטי שמקבל את המוצר דרך בית החולים. בעתיד ייתכן B2G: מנכ"ל משרד הבריאות החליט ב-2021 להקים מרכז שליטה ארצי לצנתורים, והוא עדיין לא הוקם בסוף תקופת הביקורת [42].
+
+### 4. ניתוח מתחרים (דועאא, #45)
+
+✓ = מתועד במקור ציבורי · ? = לא מצאנו תיעוד ציבורי (לא הוכחה שאין) · מתוכנן = אצלנו, עדיין לא נבנה
+
+| יכולת | Viz.ai | RapidAI | Aidoc | TigerConnect | Spok | PerfectServe | Pulsara | אנחנו |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| זיהוי שבץ ב-AI | ✓ [20] | ✓ [22] | ✓ [26] | ? | ? | ? | מתחבר לספקי AI [48] | לא, מתחברים |
+| תהליך עבודה לשבץ | ✓ [44] | ✓ [22] | ✓ [26] | ✓ [47] | ? | ✓ [46] | ✓ [48] | מתוכנן |
+| הסלמה אוטומטית בלי אישור קבלה | ? | ? | מסלולי הסלמה; לא ברור אם לפי זמן [27] | ✓ [30] | ✓ [29] | ✓ [46] | ? | מתוכנן |
+| חותמות זמן או ניתוח נתונים | ✓ [21] | ✓ [22] | ✓ [28] | ? | ✓ [29] | ? | ? | מתוכנן |
+| סימולציה של כללי הסלמה לפני הפעלה | ? | ? | ? | ? | ? | ? | ? | מתוכנן |
+| מחשבון ROI | ? | ? | ? | ? | ? | ? | ✓ [48] | טיוטה קיימת |
+| היקף (לפי החברה) | 2,000 בתי חולים [44] | 2,500+ [45] | ? | 6,000+ ארגונים [30] | ? | ? | ? | 0 |
+
+מסקנות:
+1. הסלמה היא לא היתרון שלנו. שלושה ספקים כבר מתעדים אותה. PerfectServe אפילו מדווחת על נוירולוג תורן: זמן תגובה ירד מ-22 ל-2 דקות בבית חולים אחד (נתון של הספק) [46].
+2. גם לוח בקרה ומחשבון ROI לבדם הם לא יתרון ייחודי.
+3. היכולת היחידה שלא מצאנו אצל אף מתחרה היא סימולציה של כללי ההסלמה של בית החולים לפני שמפעילים אותם. זה הבידול שצריך להוביל במצגת.
+4. נתון ה-22 ל-2 דקות הוא גם חדשות טובות: הוא מראה שהבעיה קיימת ושיש מי שקונה פתרון.
+
+### 5. תמהיל השיווק: 4P ו-7P (קליאו, #44)
+
+| P | ההחלטה שלנו |
+| --- | --- |
+| Product – מוצר | שכבה ניטרלית מעל מערכות קיימות: הסלמה, ציר זמן, סימולציה, דוח ערך. "התראה משנית" שלא מחליפה את Viz.ai |
+| Price – מחיר | מנוי שנתי. טיוטה: €40,000 + €15,000 הקמה. אזהרה: במסמך של CMS על Viz.ai חישוב הדוגמה הוא $25,000 בשנה לבית חולים [51], כלומר תוסף יקר יותר מהמוצר שעליו הוא יושב. צריך לבדוק מחיר נמוך יותר |
+| Place – מקום | מכירה ישירה למרכזי צנתור, ואז לבתי החולים שמעבירים אליהם. בהמשך שותפות עם ספק קיים |
+| Promotion – קידום | הדגמה על נתונים סינתטיים, כנסי שבץ, פרסום תוצאות הפיילוט |
+| People – אנשים | איש הצלחת לקוח אחד לכל בית חולים, ורופא או רכזת שבץ כ"מוביל פנימי" |
+| Process – תהליך | הטמעה ב-4 צעדים: מיפוי תורנויות, סימולציה, הפעלה במקביל (בלי הסלמה אמיתית), הפעלה מלאה |
+| Physical evidence – ראיות | לוח בקרה, הסכם רמת שירות (יעד זמינות 99.9%), דוח חודשי, סיפור מקרה מהפיילוט |
+
+4P הוא מה שמוכרים. 7P הוא למה נשארים: בלי תהליך ואנשים, הצוות יכבה את ההתראות.
+
+### 6. מחזור חיי מוצר ו-BCG (דועאא, #45)
+
+מחזור חיים: המוצר שלנו נמצא לפני ההשקה ובכניסה לשלב החשיפה (אב-טיפוס, אין מכירות ואין רווח). הקטגוריה, AI לשבץ, נמצאת בצמיחה.
+
+BCG: אנחנו סימן שאלה (Question Mark).
+
+| ציר | נתון | מסקנה |
+| --- | --- | --- |
+| צמיחת שוק | AI לשבץ: 38.4% בשנה, מ-$0.32 מיליארד (2025) ל-$1.60 מיליארד (2030) [38]. הערכה אחרת: 31.74% בשנה [39]. תקשורת קלינית: 18.1% בשנה [40] | גבוהה |
+| נתח שוק יחסי | 0 לקוחות, מול 2,000 של Viz.ai [44] ו-2,500+ של RapidAI [45] | נמוך (אפס) |
+
+- גודל השוק לא מוסכם: ל-2025 ההערכות הן $0.32 מיליארד [38] ו-$0.60 מיליארד [39]. שתיהן מסכימות שהצמיחה מעל 30%, וזה מה שקובע את המיקום.
+- אלה תחזיות של חברות מחקר מסחריות, לא מחקר אקדמי.
+- סיכון: אימוץ AI לשבץ תלוי בתשלום. במדגם Medicare בארה"ב השימוש שחויב הגיע לשיא של 21% מהמקרים ב-2022 [43].
+
+האסטרטגיה: להפוך מסימן שאלה לכוכב בנישה צרה (כללי הסלמה לשבץ במרכזי צנתור) במקום להתחרות על כל השוק. נקודת החלטה: אם אין בית חולים משלם אחד עד סוף שנה 3, לא ממשיכים להשקיע בצורה הזו. היעד שלנו הוא 3.
+
+### 7. חדשנים וחציית התהום (דועאא, #45)
+
+| קבוצה (רוג'רס [49]) | מי אלה אצלנו | מה משכנע אותם |
+| --- | --- | --- |
+| חדשנים (2.5%) | מנהל יחידת שבץ ומרכז החדשנות במרכז צנתור אקדמי גדול, שכבר עובד עם AI | הזדמנות לבדוק ראשון ולפרסם מאמר |
+| מאמצים מוקדמים (13.5%) | מרכזי שבץ מקיפים אחרים עם רשת של בתי חולים מעבירים | חזון, ויתרון על פני מרכזים אחרים |
+| התהום | | |
+| רוב מוקדם (34%) | מרכזי שבץ ראשוניים ובתי חולים קהילתיים | הוכחה מבית חולים שדומה להם, בלי סיכון |
+| רוב מאוחר ומשתהים (50%) | בתי חולים קטנים בלי תשתית | דרישה רגולטורית או מוצר מובנה |
+
+למה דווקא מרכזים גדולים ראשונים: בארה"ב, הסיכוי לשימוש ב-AI לשבץ היה גבוה יותר במרכזי שבץ מקיפים (OR 1.5), והשימוש היה הנפוץ ביותר במוסדות עם 1,000 מיטות ומעלה [43].
+
+איפה התהום: לפי אחוזי רוג'רס, 16% מ-2,038 מרכזים הם כ-326. משם והלאה הקונה כבר לא מתלהב מחדשנות. הרוב המוקדם לא סומך על המלצה מהחדשנים, הוא רוצה הוכחה מהשוק שלו [50].
+
+האסטרטגיה לשכנע את הרוב המוקדם:
+1. ראש חוף אחד: שבץ בלבד, מרכזי צנתור בלבד. לא להתרחב לתסחיף ריאתי לפני שיש הוכחה.
+2. הוכחה מבית חולים דומה: בפיילוט לכלול לפחות בית חולים מעביר אחד (spoke), כדי שהממליץ לרוב המוקדם יהיה בית חולים כמוהו ולא מרכז אקדמי.
+3. מוצר שלם: חיבור, הדרכה, תמיכה ודוח מוכנים מראש, כדי שלבית חולים בלי צוות מחשוב גדול לא תהיה עבודה.
+4. כניסה בלי סיכון: מתחילים מ"בדיקת עיכובים", סימולציה על חותמות זמן של בית החולים, בלי לגעת במערכת החיה. כמו שטסלה השתמשה במוצר אחד לשוק המוקדם ובאחר לשוק העיקרי.
+5. רכיבה על מה שכבר מותקן: מתחברים למערכת ההתראות הקיימת ולא מבקשים להחליף אותה.
+
+### 8. Lean Canvas (ג'ואל, #47)
+
+| בלוק | תוכן |
+| --- | --- |
+| 1. פלחי לקוחות | משלם: הנהלת מרכז צנתור. משתמש: רופא תורן, אחות, רכזת שבץ |
+| מאמצים ראשונים | מרכז צנתור אקדמי שכבר עובד עם התראות AI ויש לו מומחה תורן אחד |
+| 2. בעיה | (1) התראה יכולה להישאר בלי מענה ואף אחד לא יודע. (2) לא רואים איפה אובדות הדקות. (3) משנים נהלים בלי לבדוק קודם |
+| חלופות קיימות | טלפון ידני, כרטיס תורנויות, TigerConnect / Spok / PerfectServe, WhatsApp |
+| 3. הצעת ערך ייחודית | "כל התראת שבץ מקבלת מענה, וכל שינוי נבדק לפני שמפעילים אותו" |
+| רעיון במשפט | סימולטור טיסה להתראות שבץ |
+| 4. פתרון (MVP) | התראה מדומה, טיימר, העברה לתורן הבא, יומן זמנים, והשוואה של שני כללים בסימולציה |
+| 5. ערוצים | מכירה ישירה, כנסי שבץ, מרכז ממליץ לבתי החולים שלו, בהמשך ספק קיים |
+| 6. הכנסות | מנוי שנתי, דמי הקמה, בדיקת עיכובים חד-פעמית |
+| 7. עלויות | פיתוח, ענן, חיבור לבתי חולים, רגולציה ואבטחה, תמיכה |
+| 8. מדדים | % שאושרו תוך X דקות, זמן חציוני ואחוזון 90 לאישור, הודעות נוספות ל-100 התראות, פיילוטים שהפכו למשלמים |
+| 9. יתרון לא הוגן | עדיין אין לנו. מה שיכול להפוך לכזה: מאגר של ציר זמן וכללי הסלמה מכמה בתי חולים, שמשפר את הסימולציה עם כל לקוח |
+
+### 9. מ-Lean Canvas להחלטות ארכיטקטורה (הבה, #46)
+
+| בלוק | ההחלטה העסקית | החלטת ארכיטקטורה | מה דחינו ולמה | המחיר |
+| --- | --- | --- | --- | --- |
+| בעיה | אסור שהתראה תיעלם | טיימר ומצב נשמרים במסד נתונים לפני השליחה, עם ניסיון חוזר ומניעת כפילויות | טיימר בזיכרון השרת: נפילה מוחקת התראה | יותר מורכבות ובדיקות |
+| פתרון (MVP) | לבנות קטן ומהר | מערכת אחת מחולקת למודולים (Modular monolith) | Microservices: יותר מדי תפעול לצוות של 4 | נפצל בהמשך אם יהיה צורך |
+| ערוצים | מתחברים לכל ספק | פורמט אירוע אחד + מתאם (Adapter) לכל מערכת, FHIR/HL7 כשאפשר | קוד ישיר ל-Viz.ai: תלות בספק אחד | צריך לתחזק מתאמים |
+| הצעת ערך | בודקים לפני שמפעילים | מנוע הכללים הוא רכיב אחד שרץ גם במערכת החיה וגם בסימולציה | שני מימושים: הסימולציה לא תייצג את המציאות | הכללים חייבים להיות מנותקים מהשליחה |
+| מדדים | מוכיחים בדקות | יומן אירועים שרק מוסיפים אליו (append-only), והמדדים מחושבים ממנו | שמירת סיכומים בלבד: אי אפשר לבדוק או לחשב מחדש | יותר אחסון |
+| פלחי לקוחות | בית חולים סומך עלינו | בלי תמונות ובלי פרטי מטופל: מזהה פנימי, זמנים ותפקידים. הפרדה בין בתי חולים | העתקת תיק המטופל: סיכון פרטיות ורגולציה | צריך מזהה כדי לקשר לרשומה |
+| הכנסות | מנוי לכל בית חולים | Multi-tenant: מערכת אחת, הגדרות וכללים לכל לקוח | התקנה נפרדת לכל לקוח: יקר לתחזק | בדיקות הפרדה חובה |
+| עלויות | לשלם לפי שימוש | עיבוד מונע אירועים בענן. כל מקרי השבץ בישראל הם כ-50 ביום (18,373 / 365 [42]), עומס קטן מאוד | שרת גדול שפועל תמיד | התחלה איטית: רכיב ההתראה נשאר פעיל תמיד כדי לעמוד ביעד של 5 שניות |
+| יתרון לא הוגן | לומדים מכמה בתי חולים | אותו פורמט אירוע אצל כולם, וסטטיסטיקה מצרפית רק באישור בית החולים | פורמט שונה לכל לקוח | דורש הסכמה חוזית |
+
+</div>
+
+---
+
+## Our answer (in English)
+
+**Marketing strategy: No Alert Left Unanswered**
+
+**The main message:** alert escalation already exists in the market. What we offer is testing a hospital's escalation rules in a simulation before switching them on, and proving in minutes what changed.
+
+### 1. Consumer vs. customer (Cleo, #44)
+
+| Role | Who it is for us | What they care about |
+| --- | --- | --- |
+| Consumer (user) | On-call stroke doctor, ER nurse, stroke coordinator | One clear alert, no extra noise |
+| Customer (payer) | Hospital or hospital-network management | Proven value, low risk, a clear price |
+| Influencers | Head of the stroke unit, IT, procurement | Easy integration, security, compliance |
+| Final beneficiary | The patient | Fewer minutes to treatment |
+
+**What it means:** the doctor doesn't pay, and the manager doesn't receive the alerts. So the message to doctors is "you are never alone with an alert", and the message to management is "we show you where the minutes go".
+
+### 2. Segmentation (Cleo, #44)
+
+This is a business market, so we segment by type of centre, size and location.
+
+| Condition for a useful segment | A. Thrombectomy centres (hubs) | B. Hospitals without thrombectomy (spokes) | C. Networks and national bodies |
+| --- | --- | --- | --- |
+| Measurable | 11 centres in Israel [42] | In the US, 2,038 hospitals were certified as a primary stroke centre or higher, including thrombectomy centres [41] | Few bodies: Ministry of Health, health funds, networks |
+| Accessible | High: few unit heads, professional conferences | Medium: through the hub they transfer to | Low: tenders, long process |
+| Profitable | Small in Israel alone: 11 × €40,000 = €440,000 a year | Large abroad: 2,038 × €40,000 ≈ €81.5M a year (theoretical ceiling) | One big contract, but uncertain |
+| Actionable | Yes, the pilot is aimed here | Yes, once a hub recommends us | Later |
+
+**First target: segment A, thrombectomy centres.** Israel is a market for proof, not a market big enough for profit. The €40,000 is our draft price, not a tested one.
+
+**Why the problem is real in Israel** (State Comptroller, July 2024 [42]):
+- About 18,400 stroke cases in 2020, and a 36% shortfall of hospital neurologists (2024).
+- Six of the 11 thrombectomy centres have only one specialist.
+- The median transfer time from the ER of a non-thrombectomy hospital to a thrombectomy hospital was 174–192 minutes, against a recommended 120.
+- About half of the patients transferred for thrombectomy in 2019–2021 did not get it, mainly because the time window closed.
+
+**Careful:** the report does not measure unanswered alerts. It shows that minutes are lost, not that unanswered alerts are the cause.
+
+### 3. Business model (Cleo, #44)
+
+**B2B:** we sell a yearly subscription to an organization (a hospital). It is not B2C, because the patient neither buys nor uses it. It is not B2B2C, because no private consumer receives the product through the hospital. B2G is possible later: in 2021 the Ministry of Health's Director-General decided to set up a national control centre for thrombectomy, and it had not been established by the end of the audit [42].
+
+### 4. Competitor analysis (Doaa, #45)
+
+✓ = documented in a public source · ? = no public documentation found (not proof that it is missing) · planned = ours, not built yet
+
+| Capability | Viz.ai | RapidAI | Aidoc | TigerConnect | Spok | PerfectServe | Pulsara | **Us** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI stroke detection | ✓ [20] | ✓ [22] | ✓ [26] | ? | ? | ? | Connects to AI vendors [48] | No, we connect |
+| Stroke workflow | ✓ [44] | ✓ [22] | ✓ [26] | ✓ [47] | ? | ✓ [46] | ✓ [48] | Planned |
+| Automatic escalation without acknowledgement | ? | ? | Escalation pathways; unclear if time-based [27] | ✓ [30] | ✓ [29] | ✓ [46] | ? | Planned |
+| Timestamps or analytics | ✓ [21] | ✓ [22] | ✓ [28] | ? | ✓ [29] | ? | ? | Planned |
+| **Simulating escalation rules before go-live** | ? | ? | ? | ? | ? | ? | ? | **Planned** |
+| ROI calculator | ? | ? | ? | ? | ? | ? | ✓ [48] | Draft exists |
+| Reach (company's own figure) | 2,000 hospitals [44] | 2,500+ [45] | ? | 6,000+ organizations [30] | ? | ? | ? | 0 |
+
+**Conclusions:**
+1. **Escalation is not our advantage.** Three vendors already document it. PerfectServe even reports it for on-call neurologists: response time fell from 22 to 2 minutes at one hospital (vendor figure) [46].
+2. A dashboard or an ROI calculator on its own is not unique either.
+3. **The only capability we found at no competitor is simulating the hospital's own escalation rules before switching them on.** This should lead the presentation.
+4. The 22-to-2-minute figure is also good news: the problem exists and hospitals pay to solve it.
+
+### 5. Marketing mix: 4P and 7P (Cleo, #44)
+
+| P | Our decision |
+| --- | --- |
+| Product | A neutral layer on top of existing systems: escalation, timeline, simulation, value report. A "secondary alert" that does not replace Viz.ai |
+| Price | Yearly subscription. Draft: €40,000 + €15,000 setup. **Warning:** the worked example in the CMS document on Viz.ai uses $25,000 a year per hospital [51], so our add-on would cost more than the product it sits on. A lower price should be tested |
+| Place | Direct sales to thrombectomy centres, then the hospitals that transfer to them. Later, a partnership with an existing vendor |
+| Promotion | A demo on synthetic data, stroke conferences, publishing the pilot results |
+| People | One customer-success person per hospital, plus a doctor or stroke coordinator as the internal champion |
+| Process | Four-step onboarding: map the on-call roster, simulate, run in parallel (no live escalation), go live |
+| Physical evidence | Dashboard, service-level agreement (99.9% uptime target), monthly report, pilot case study |
+
+4P is what we sell. 7P is why they stay: without process and people, staff will mute the alerts.
+
+### 6. Product life cycle and BCG (Doaa, #45)
+
+**Life cycle:** our product is pre-launch, entering the **introduction** stage (prototype, no sales, no profit). The category, stroke AI, is in **growth**.
+
+**BCG: we are a Question Mark.**
+
+| Axis | Data | Result |
+| --- | --- | --- |
+| Market growth | Stroke AI: 38.4% a year, from $0.32B (2025) to $1.60B (2030) [38]. Another estimate: 31.74% a year [39]. Clinical communication: 18.1% a year [40] | High |
+| Relative market share | 0 customers, against 2,000 for Viz.ai [44] and 2,500+ for RapidAI [45] | Low (zero) |
+
+- The market size is disputed: for 2025 the estimates are $0.32B [38] and $0.60B [39]. Both agree that growth is above 30%, and that is what sets our position.
+- These are forecasts by commercial research firms, not academic studies.
+- Risk: stroke-AI adoption depends on payment. In a US Medicare sample, billed use peaked at 21% of cases in 2022 [43].
+
+**Strategy:** move from Question Mark to Star in a narrow niche (stroke escalation rules in thrombectomy centres) instead of competing for the whole market. **Decision point:** if no hospital is paying by the end of year 3, we stop investing in this form. Our target is 3.
+
+### 7. Innovators and crossing the chasm (Doaa, #45)
+
+| Group (Rogers [49]) | Who they are for us | What convinces them |
+| --- | --- | --- |
+| **Innovators (2.5%)** | The head of the stroke unit and the innovation centre at a large academic thrombectomy centre that already uses AI | Being first to test it, and publishing |
+| Early adopters (13.5%) | Other comprehensive stroke centres with a network of referring hospitals | A vision, and an edge over other centres |
+| **The chasm** | | |
+| **Early majority (34%)** | Primary stroke centres and community hospitals | Proof from a hospital like theirs, with no risk |
+| Late majority and laggards (50%) | Small hospitals without the infrastructure | A regulatory requirement, or a built-in product |
+
+**Why large centres first:** in the US, the odds of using stroke AI were higher at comprehensive stroke centres (OR 1.5), and use was most common at facilities with 1,000 beds or more [43].
+
+**Where the chasm is:** by Rogers' percentages, 16% of 2,038 centres is about 326. Beyond that point, buyers are no longer excited by novelty. The early majority does not trust recommendations from innovators; it wants proof from its own market [50].
+
+**Strategy to convince the early majority:**
+1. **One beachhead:** stroke only, thrombectomy centres only. No expansion to pulmonary embolism before we have proof.
+2. **Proof from a similar hospital:** include at least one referring hospital (spoke) in the pilot, so that the reference for the early majority is a hospital like theirs, not an academic centre.
+3. **A whole product:** integration, training, support and report ready in advance, so a hospital without a large IT team has no extra work.
+4. **A risk-free way in:** start with a "delay check", a simulation on the hospital's own timestamps that never touches the live system. Tesla did the same: one product for the early market, another for the main market.
+5. **Ride on what is installed:** connect to the existing alert system instead of asking them to replace it.
+
+### 8. Lean Canvas (Joelle, #47)
+
+| Block | Content |
+| --- | --- |
+| 1. Customer segments | Pays: management of a thrombectomy centre. Uses: on-call doctor, nurse, stroke coordinator |
+| Early adopters | An academic thrombectomy centre that already uses AI alerts and has one specialist on call |
+| 2. Problem | (1) An alert can go unanswered and nobody knows. (2) Nobody sees where the minutes are lost. (3) Procedures change without testing first |
+| Existing alternatives | Manual phone calls, paper rosters, TigerConnect / Spok / PerfectServe, WhatsApp |
+| 3. Unique value proposition | "Every stroke alert gets an answer, and every change is tested before it goes live" |
+| High-level concept | A flight simulator for stroke alerts |
+| 4. Solution (MVP) | A simulated alert, a timer, hand-over to the next doctor on call, a time log, and a comparison of two rules in simulation |
+| 5. Channels | Direct sales, stroke conferences, a hub recommending us to its hospitals, later an existing vendor |
+| 6. Revenue streams | Yearly subscription, setup fee, one-time delay check |
+| 7. Cost structure | Development, cloud, hospital integration, regulation and security, support |
+| 8. Key metrics | % acknowledged within X min, median and 90th-percentile time to acknowledge, extra messages per 100 alerts, pilots that became paying customers |
+| 9. Unfair advantage | **We don't have one yet.** What could become one: timelines and escalation rules from several hospitals, which make the simulation better with every customer |
+
+### 9. From Lean Canvas to architecture decisions (Hiba, #46)
+
+| Block | Business decision | Architecture decision | What we rejected, and why | The price |
+| --- | --- | --- | --- | --- |
+| Problem | An alert must never disappear | Timer and state are saved in a database before sending, with retries and duplicate prevention | A timer in server memory: a crash deletes the alert | More complexity and testing |
+| Solution (MVP) | Build small and fast | One system split into modules (modular monolith) | Microservices: too much operations work for a team of 4 | We split later if needed |
+| Channels | Connect to any vendor | One event format + an adapter per system, FHIR/HL7 where possible | Code written directly for Viz.ai: dependence on one vendor | Adapters need maintenance |
+| UVP | Test before go-live | The rules engine is one component that runs both live and in the simulation | Two implementations: the simulation would not match reality | Rules must be kept separate from sending |
+| Key metrics | Prove it in minutes | An append-only event log, with all KPIs computed from it | Saving only summaries: cannot be audited or recomputed | More storage |
+| Customer segments | Hospitals must trust us | No images and no patient details: an internal ID, times and roles. Separation between hospitals | Copying the patient record: privacy and regulatory risk | An ID is needed to link back to the record |
+| Revenue | Subscription per hospital | Multi-tenant: one system, settings and rules per customer | A separate installation per customer: expensive to maintain | Isolation tests are mandatory |
+| Cost | Pay for use | Event-driven cloud processing. All stroke cases in Israel are about 50 a day (18,373 / 365 [42]), a very small load | A large always-on server | Slow cold starts: the alert component stays always on, to meet the 5-second target |
+| Unfair advantage | Learn from several hospitals | The same event format everywhere, with pooled statistics only if the hospital agrees | A different format per customer | Needs consent in the contract |
+
+## Sources
+Numbers follow `docs/references.md`. New for this page: [38]-[51]. Vendor pages [20]-[30], [44]-[48] are the companies' own claims.
+
+## AI use
+Claude (Anthropic) read the lecture file, searched public sources and wrote this first draft on 14 Dec 2026. Each owner must check, correct and rewrite their part, then add a row to Appendix C.
+
+## Open items
+- [ ] Each owner checks their part (table at the top) and opens every source they present
+- [ ] **Price:** is €40,000 still right, given the $25,000 worked example for Viz.ai itself [51]? Changing it also changes the ROI file
+- [ ] Confirm with Viz.ai whether it escalates unanswered alerts (#11). Its homepage has a customer quote about "requiring responses within the app" [44]
+- [ ] Find out whether any vendor simulates escalation rules. We found none, but we only checked public pages
+- [ ] [43] was read as an abstract only

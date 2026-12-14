@@ -18,6 +18,8 @@ Our venture: **No Alert Left Unanswered**, an add-on to Viz.ai that escalates un
 | 05 | [[Vision, mission, values, goals and KPIs|Assignment-05-Vision-Mission-Values-Goals-KPIs]] | 2.3 | Vision, mission, values done | #28-#31, #16 |
 | 06 | [[Market research tools: survey, interview, observation|Assignment-06-Market-Research-Tools]] | 3.1 | Drafted; to post on the forum | #14 |
 | 07 | [[PESTLE + SWOT + TOWS strategies|Assignment-07-PESTLE-SWOT]] | 3.4 | Drafted; team to check | #19 |
+| 08 | [[Strategic decisions, roadmap, sustainability|Assignment-08-Strategy-Roadmap-Sustainability]] | 3.4, 3.5 | First draft; owners to check | #42, #43 |
+| 09 | [[Marketing strategy: competitors, BCG, chasm, Lean Canvas|Assignment-09-Marketing-Strategy]] | 3.2, 3.3, 3.5-3.7 | First draft; owners to check | #44-#47 |
 | – | [[Business model and ROI calculator|Business-Model-and-ROI]] | 3.7, 4 | Drafted | #13, #22 |
 | – | [[Assignment template|Assignment-Template]] | | | |
 
