@@ -65,23 +65,23 @@ B2B: מוכרים מנוי שנתי לארגון (בית חולים). זה לא 
 
 ### 4. ניתוח מתחרים (דועאא, #45)
 
-✓ = מתועד במקור ציבורי · ? = לא מצאנו תיעוד ציבורי (לא הוכחה שאין) · מתוכנן = אצלנו, עדיין לא נבנה
+✓ = מתועד במקור ציבורי · ? = לא מצאנו תיעוד ציבורי (לא הוכחה שאין) · מתוכנן = אצלנו, עדיין לא נבנה · נבדק ב-16.12.2026
 
 | יכולת | Viz.ai | RapidAI | Aidoc | TigerConnect | Spok | PerfectServe | Pulsara | אנחנו |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | זיהוי שבץ ב-AI | ✓ [20] | ✓ [22] | ✓ [26] | ? | ? | ? | מתחבר לספקי AI [48] | לא, מתחברים |
 | תהליך עבודה לשבץ | ✓ [44] | ✓ [22] | ✓ [26] | ✓ [47] | ? | ✓ [46] | ✓ [48] | מתוכנן |
 | הסלמה אוטומטית בלי אישור קבלה | ? | ? | מסלולי הסלמה; לא ברור אם לפי זמן [27] | ✓ [30] | ✓ [29] | ✓ [46] | ? | מתוכנן |
-| חותמות זמן או ניתוח נתונים | ✓ [21] | ✓ [22] | ✓ [28] | ? | ✓ [29] | ? | ? | מתוכנן |
+| חותמות זמן או ניתוח נתונים | ✓ [21] | ✓ [22] | ✓ [28] | ✓ [55] | ✓ [29] | ✓ [46] | ✓ [56] | מתוכנן |
 | סימולציה של כללי הסלמה לפני הפעלה | ? | ? | ? | ? | ? | ? | ? | מתוכנן |
 | מחשבון ROI | ? | ? | ? | ? | ? | ? | ✓ [48] | טיוטה קיימת |
-| היקף (לפי החברה) | 2,000 בתי חולים [44] | 2,500+ [45] | ? | 6,000+ ארגונים [30] | ? | ? | ? | 0 |
+| היקף (לפי החברה) | 2,000 בתי חולים בארה"ב [44] | 2,500+ בתי חולים [45] | כ-2,000 בתי חולים [52] | 7,000+ ארגונים [30] | 2,000+ בתי חולים [53] | 500+ בתי חולים [54] | ? | 0 |
 
 מסקנות:
-1. הסלמה היא לא היתרון שלנו. שלושה ספקים כבר מתעדים אותה. PerfectServe אפילו מדווחת על נוירולוג תורן: זמן תגובה ירד מ-22 ל-2 דקות בבית חולים אחד (נתון של הספק) [46].
+1. הסלמה היא לא היתרון שלנו. שלושה ספקים כבר מתעדים אותה. PerfectServe מדווחת על נוירולוג תורן: זמן התגובה ירד מ-22 ל-2 דקות בבית חולים אחד עם 772 מיטות (נתון של הספק) [46].
 2. גם לוח בקרה ומחשבון ROI לבדם הם לא יתרון ייחודי.
-3. היכולת היחידה שלא מצאנו אצל אף מתחרה היא סימולציה של כללי ההסלמה של בית החולים לפני שמפעילים אותם. זה הבידול שצריך להוביל במצגת.
-4. נתון ה-22 ל-2 דקות הוא גם חדשות טובות: הוא מראה שהבעיה קיימת ושיש מי שקונה פתרון.
+3. היכולת שלא מצאנו אצל אף מתחרה היא סימולציה של כללי ההסלמה של בית החולים לפני שמפעילים אותם. זה הבידול שצריך להוביל במצגת.
+4. נתון ה-22 ל-2 דקות מראה שהבעיה קיימת ושיש מי שקונה פתרון [46].
 
 ### 5. תמהיל השיווק: 4P ו-7P (קליאו, #44)
 
@@ -99,7 +99,7 @@ B2B: מוכרים מנוי שנתי לארגון (בית חולים). זה לא 
 
 ### 6. מחזור חיי מוצר ו-BCG (דועאא, #45)
 
-מחזור חיים: המוצר שלנו נמצא לפני ההשקה ובכניסה לשלב החשיפה (אב-טיפוס, אין מכירות ואין רווח). הקטגוריה, AI לשבץ, נמצאת בצמיחה.
+מחזור חיים: המוצר שלנו נמצא לפני השקה ובכניסה לשלב ההחדרה (Introduction): אב-טיפוס, אין מכירות ואין רווח. הקטגוריה, AI לשבץ, נמצאת בצמיחה [38].
 
 BCG: אנחנו סימן שאלה (Question Mark).
 
@@ -108,31 +108,31 @@ BCG: אנחנו סימן שאלה (Question Mark).
 | צמיחת שוק | AI לשבץ: 38.4% בשנה, מ-$0.32 מיליארד (2025) ל-$1.60 מיליארד (2030) [38]. הערכה אחרת: 31.74% בשנה [39]. תקשורת קלינית: 18.1% בשנה [40] | גבוהה |
 | נתח שוק יחסי | 0 לקוחות, מול 2,000 של Viz.ai [44] ו-2,500+ של RapidAI [45] | נמוך (אפס) |
 
-- גודל השוק לא מוסכם: ל-2025 ההערכות הן $0.32 מיליארד [38] ו-$0.60 מיליארד [39]. שתיהן מסכימות שהצמיחה מעל 30%, וזה מה שקובע את המיקום.
+- גודל השוק לא מוסכם: ל-2025 ההערכות הן $0.32 מיליארד [38] ו-$0.60 מיליארד [39]. שתיהן מצביעות על צמיחה מעל 30%.
 - אלה תחזיות של חברות מחקר מסחריות, לא מחקר אקדמי.
 - סיכון: אימוץ AI לשבץ תלוי בתשלום. במדגם Medicare בארה"ב השימוש שחויב הגיע לשיא של 21% מהמקרים ב-2022 [43].
 
-האסטרטגיה: להפוך מסימן שאלה לכוכב בנישה צרה (כללי הסלמה לשבץ במרכזי צנתור) במקום להתחרות על כל השוק. נקודת החלטה: אם אין בית חולים משלם אחד עד סוף שנה 3, לא ממשיכים להשקיע בצורה הזו. היעד שלנו הוא 3.
+האסטרטגיה: להפוך מסימן שאלה לכוכב בנישה צרה (כללי הסלמה לשבץ במרכזי צנתור) במקום להתחרות על כל השוק. היעד שלנו: 3 בתי חולים משלמים עד סוף שנה 3. נקודת החלטה: אם אין אפילו בית חולים משלם אחד עד אז, לא ממשיכים להשקיע בצורה הזו.
 
 ### 7. חדשנים וחציית התהום (דועאא, #45)
 
 | קבוצה (רוג'רס [49]) | מי אלה אצלנו | מה משכנע אותם |
 | --- | --- | --- |
-| חדשנים (2.5%) | מנהל יחידת שבץ ומרכז החדשנות במרכז צנתור אקדמי גדול, שכבר עובד עם AI | הזדמנות לבדוק ראשון ולפרסם מאמר |
+| חדשנים (2.5%) | מנהל יחידת שבץ ומרכז החדשנות במרכז צנתור אקדמי גדול, שכבר עובד עם AI | להיות ראשונים לבדוק ולפרסם מאמר |
 | מאמצים מוקדמים (13.5%) | מרכזי שבץ מקיפים אחרים עם רשת של בתי חולים מעבירים | חזון, ויתרון על פני מרכזים אחרים |
 | התהום | | |
 | רוב מוקדם (34%) | מרכזי שבץ ראשוניים ובתי חולים קהילתיים | הוכחה מבית חולים שדומה להם, בלי סיכון |
 | רוב מאוחר ומשתהים (50%) | בתי חולים קטנים בלי תשתית | דרישה רגולטורית או מוצר מובנה |
 
-למה דווקא מרכזים גדולים ראשונים: בארה"ב, הסיכוי לשימוש ב-AI לשבץ היה גבוה יותר במרכזי שבץ מקיפים (OR 1.5), והשימוש היה הנפוץ ביותר במוסדות עם 1,000 מיטות ומעלה [43].
+למה מרכזים גדולים ראשונים: בארה"ב, הסיכוי לשימוש ב-AI לשבץ היה גבוה יותר במרכזי שבץ מקיפים (OR 1.5), והשימוש היה הנפוץ ביותר במוסדות עם 1,000 מיטות ומעלה [43].
 
-איפה התהום: לפי אחוזי רוג'רס, 16% מ-2,038 מרכזים הם כ-326. משם והלאה הקונה כבר לא מתלהב מחדשנות. הרוב המוקדם לא סומך על המלצה מהחדשנים, הוא רוצה הוכחה מהשוק שלו [50].
+איפה התהום: לפי אחוזי רוג'רס [49], 16% מ-2,038 מרכזים [41] הם כ-326 (חישוב שלנו). הרוב המוקדם לא מסתפק בהמלצה של חדשנים, הוא רוצה הוכחה מהשוק שלו [50].
 
 האסטרטגיה לשכנע את הרוב המוקדם:
 1. ראש חוף אחד: שבץ בלבד, מרכזי צנתור בלבד. לא להתרחב לתסחיף ריאתי לפני שיש הוכחה.
 2. הוכחה מבית חולים דומה: בפיילוט לכלול לפחות בית חולים מעביר אחד (spoke), כדי שהממליץ לרוב המוקדם יהיה בית חולים כמוהו ולא מרכז אקדמי.
 3. מוצר שלם: חיבור, הדרכה, תמיכה ודוח מוכנים מראש, כדי שלבית חולים בלי צוות מחשוב גדול לא תהיה עבודה.
-4. כניסה בלי סיכון: מתחילים מ"בדיקת עיכובים", סימולציה על חותמות זמן של בית החולים, בלי לגעת במערכת החיה. כמו שטסלה השתמשה במוצר אחד לשוק המוקדם ובאחר לשוק העיקרי.
+4. כניסה בלי סיכון: מתחילים מ"בדיקת עיכובים", סימולציה על חותמות זמן של בית החולים, בלי לגעת במערכת החיה.
 5. רכיבה על מה שכבר מותקן: מתחברים למערכת ההתראות הקיימת ולא מבקשים להחליף אותה.
 
 ### 8. Lean Canvas (ג'ואל, #47)
@@ -214,23 +214,23 @@ This is a business market, so we segment by type of centre, size and location.
 
 ### 4. Competitor analysis (Doaa, #45)
 
-✓ = documented in a public source · ? = no public documentation found (not proof that it is missing) · planned = ours, not built yet
+✓ = documented in a public source · ? = no public documentation found (not proof that it is missing) · planned = ours, not built yet · checked 16 Dec 2026
 
 | Capability | Viz.ai | RapidAI | Aidoc | TigerConnect | Spok | PerfectServe | Pulsara | **Us** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI stroke detection | ✓ [20] | ✓ [22] | ✓ [26] | ? | ? | ? | Connects to AI vendors [48] | No, we connect |
 | Stroke workflow | ✓ [44] | ✓ [22] | ✓ [26] | ✓ [47] | ? | ✓ [46] | ✓ [48] | Planned |
 | Automatic escalation without acknowledgement | ? | ? | Escalation pathways; unclear if time-based [27] | ✓ [30] | ✓ [29] | ✓ [46] | ? | Planned |
-| Timestamps or analytics | ✓ [21] | ✓ [22] | ✓ [28] | ? | ✓ [29] | ? | ? | Planned |
+| Timestamps or analytics | ✓ [21] | ✓ [22] | ✓ [28] | ✓ [55] | ✓ [29] | ✓ [46] | ✓ [56] | Planned |
 | **Simulating escalation rules before go-live** | ? | ? | ? | ? | ? | ? | ? | **Planned** |
 | ROI calculator | ? | ? | ? | ? | ? | ? | ✓ [48] | Draft exists |
-| Reach (company's own figure) | 2,000 hospitals [44] | 2,500+ [45] | ? | 6,000+ organizations [30] | ? | ? | ? | 0 |
+| Reach (company's own figure) | 2,000 US hospitals [44] | 2,500+ hospitals [45] | nearly 2,000 hospitals [52] | 7,000+ organizations [30] | 2,000+ hospitals [53] | 500+ hospitals [54] | ? | 0 |
 
 **Conclusions:**
-1. **Escalation is not our advantage.** Three vendors already document it. PerfectServe even reports it for on-call neurologists: response time fell from 22 to 2 minutes at one hospital (vendor figure) [46].
+1. Escalation is not our advantage. Three vendors already document it. PerfectServe reports that on-call neurologist response time fell from 22 to 2 minutes at one 772-bed hospital (vendor figure) [46].
 2. A dashboard or an ROI calculator on its own is not unique either.
-3. **The only capability we found at no competitor is simulating the hospital's own escalation rules before switching them on.** This should lead the presentation.
-4. The 22-to-2-minute figure is also good news: the problem exists and hospitals pay to solve it.
+3. The capability we found at no competitor is simulating the hospital's own escalation rules before switching them on. This should lead the presentation.
+4. The 22-to-2-minute figure shows that the problem exists and that hospitals buy solutions for it [46].
 
 ### 5. Marketing mix: 4P and 7P (Cleo, #44)
 
@@ -248,7 +248,7 @@ This is a business market, so we segment by type of centre, size and location.
 
 ### 6. Product life cycle and BCG (Doaa, #45)
 
-**Life cycle:** our product is pre-launch, entering the **introduction** stage (prototype, no sales, no profit). The category, stroke AI, is in **growth**.
+**Life cycle:** our product is pre-launch, entering the introduction stage (prototype, no sales, no profit). The category, stroke AI, is in growth [38].
 
 **BCG: we are a Question Mark.**
 
@@ -257,32 +257,32 @@ This is a business market, so we segment by type of centre, size and location.
 | Market growth | Stroke AI: 38.4% a year, from $0.32B (2025) to $1.60B (2030) [38]. Another estimate: 31.74% a year [39]. Clinical communication: 18.1% a year [40] | High |
 | Relative market share | 0 customers, against 2,000 for Viz.ai [44] and 2,500+ for RapidAI [45] | Low (zero) |
 
-- The market size is disputed: for 2025 the estimates are $0.32B [38] and $0.60B [39]. Both agree that growth is above 30%, and that is what sets our position.
+- The market size is disputed: for 2025 the estimates are $0.32B [38] and $0.60B [39]. Both point to growth above 30%.
 - These are forecasts by commercial research firms, not academic studies.
 - Risk: stroke-AI adoption depends on payment. In a US Medicare sample, billed use peaked at 21% of cases in 2022 [43].
 
-**Strategy:** move from Question Mark to Star in a narrow niche (stroke escalation rules in thrombectomy centres) instead of competing for the whole market. **Decision point:** if no hospital is paying by the end of year 3, we stop investing in this form. Our target is 3.
+**Strategy:** move from Question Mark to Star in a narrow niche (stroke-escalation rules in thrombectomy centres) rather than competing for the whole market. Our target: 3 paying hospitals by the end of year 3. Decision point: if not even one hospital is paying by then, we stop investing in this form.
 
 ### 7. Innovators and crossing the chasm (Doaa, #45)
 
 | Group (Rogers [49]) | Who they are for us | What convinces them |
 | --- | --- | --- |
-| **Innovators (2.5%)** | The head of the stroke unit and the innovation centre at a large academic thrombectomy centre that already uses AI | Being first to test it, and publishing |
+| Innovators (2.5%) | The head of the stroke unit and the innovation centre at a large academic thrombectomy centre that already uses AI | Being first to test it, and publishing |
 | Early adopters (13.5%) | Other comprehensive stroke centres with a network of referring hospitals | A vision, and an edge over other centres |
-| **The chasm** | | |
-| **Early majority (34%)** | Primary stroke centres and community hospitals | Proof from a hospital like theirs, with no risk |
+| The chasm | | |
+| Early majority (34%) | Primary stroke centres and community hospitals | Proof from a hospital like theirs, with no risk |
 | Late majority and laggards (50%) | Small hospitals without the infrastructure | A regulatory requirement, or a built-in product |
 
-**Why large centres first:** in the US, the odds of using stroke AI were higher at comprehensive stroke centres (OR 1.5), and use was most common at facilities with 1,000 beds or more [43].
+Why large centres first: in the US, the odds of using stroke AI were higher at comprehensive stroke centres (OR 1.5), and use was most common at facilities with 1,000 beds or more [43].
 
-**Where the chasm is:** by Rogers' percentages, 16% of 2,038 centres is about 326. Beyond that point, buyers are no longer excited by novelty. The early majority does not trust recommendations from innovators; it wants proof from its own market [50].
+Where the chasm is: by Rogers' percentages [49], 16% of 2,038 centres [41] is about 326 (our calculation). The early majority is not satisfied with a recommendation from innovators; it wants proof from its own market [50].
 
-**Strategy to convince the early majority:**
-1. **One beachhead:** stroke only, thrombectomy centres only. No expansion to pulmonary embolism before we have proof.
-2. **Proof from a similar hospital:** include at least one referring hospital (spoke) in the pilot, so that the reference for the early majority is a hospital like theirs, not an academic centre.
-3. **A whole product:** integration, training, support and report ready in advance, so a hospital without a large IT team has no extra work.
-4. **A risk-free way in:** start with a "delay check", a simulation on the hospital's own timestamps that never touches the live system. Tesla did the same: one product for the early market, another for the main market.
-5. **Ride on what is installed:** connect to the existing alert system instead of asking them to replace it.
+Strategy to convince the early majority:
+1. One beachhead: stroke only, thrombectomy centres only. No expansion to pulmonary embolism before we have proof.
+2. Proof from a similar hospital: include at least one referring hospital (spoke) in the pilot, so that the reference for the early majority is a hospital like theirs, not an academic centre.
+3. A whole product: integration, training, support and report ready in advance, so a hospital without a large IT team has no extra work.
+4. A risk-free way in: start with a "delay check", a simulation on the hospital's own timestamps that never touches the live system.
+5. Ride on what is installed: connect to the existing alert system instead of asking them to replace it.
 
 ### 8. Lean Canvas (Joelle, #47)
 
@@ -316,7 +316,13 @@ This is a business market, so we segment by type of centre, size and location.
 | Unfair advantage | Learn from several hospitals | The same event format everywhere, with pooled statistics only if the hospital agrees | A different format per customer | Needs consent in the contract |
 
 ## Sources
-Numbers follow `docs/references.md`. New for this page: [38]-[51]. Vendor pages [20]-[30], [44]-[48] are the companies' own claims.
+Numbers follow `docs/references.md`. New for this page: [38]-[56]. Vendor pages [20]-[30], [44]-[48], [52]-[56] are the companies' own claims.
+
+[52] Aidoc, "Aidoc Raises $150 Million Series E...," PR Newswire, Apr. 29, 2026. [Online]. Available: https://www.prnewswire.com/il/news-releases/aidoc-raises-150-million-series-e-led-by-goldman-sachs-to-scale-clinical-ai-for-earlier-safer-diagnoses-302757181.html (vendor source)
+[53] Spok, "Customer ROI metrics." [Online]. Available: https://www.spok.com/?p=14981 (vendor source)
+[54] PerfectServe, "Best TigerConnect Competitors in 2026 for Healthcare Clinical Communication." [Online]. Available: https://www.perfectserve.com/blog/tigerconnect-competitors/ (vendor source)
+[55] TigerConnect, "Clinical Workflow Intelligence for Deeper Insights," datasheet, 2024. [Online]. Available: https://tigerconnect.com/wp-content/uploads/2024/03/datasheet-advanced-analytics.pdf (vendor source)
+[56] Pulsara, "10 Ways Pulsara Helps During Time-Sensitive Emergencies." [Online]. Available: https://www.pulsara.com/blog/10-ways-pulsara-helps-during-time-sensitive-emergencies (vendor source)
 
 ## AI use
 Claude (Anthropic) read the lecture file, searched public sources and wrote this first draft on 14 Dec 2026. Each owner must check, correct and rewrite their part, then add a row to Appendix C.
