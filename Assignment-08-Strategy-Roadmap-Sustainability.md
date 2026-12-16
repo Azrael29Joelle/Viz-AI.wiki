@@ -42,6 +42,8 @@ This continues [[Assignment 07|Assignment-07-PESTLE-SWOT]]. PESTLE, SWOT and TOW
 | 4. פיילוט | שנה 2 | הפעלה במקביל בלי הסלמה אמיתית, ואז הפעלה מלאה במרכז אחד ובבית חולים מעביר אחד | WO | המדדים בסעיף 3 |
 | 5. מכירה | שנה 3 | חיבור עצמאי, דוח ערך, מתאם שני | SO, ST | 3 בתי חולים משלמים |
 
+**החלטות ירוקות במפת הדרכים (הבה, #43):** שלב 1: עיבוד מונע אירועים, ושמירת מזהה, זמנים ותפקידים בלבד. שלב 2: סימולציות ודוחות רצים בשעות של חשמל נקי, וזמן עיבוד ועלות לכל 100 התראות מוצגים בלוח הבקרה. שלב 3: אזור הענן נבחר לפי פרטיות ומהירות, ואז לפי עוצמת פחמן. רכיב ההתראה עצמו לעולם לא מחכה.
+
 ### 3. מדדים ואימות (ג'ואל, #42)
 
 | מדד | יעד שלנו (הצעה, לא עובדה) | איך מאמתים | מה עושים אם לא עומדים |
@@ -60,18 +62,18 @@ This continues [[Assignment 07|Assignment-07-PESTLE-SWOT]]. PESTLE, SWOT and TOW
 שלושת הממדים:
 - סביבתי: מערכת קטנה, בלי תמונות ובלי אימון של מודל AI.
 - כלכלי: משלמים על ענן לפי שימוש, וקוד אחד לכל בתי החולים.
-- חברתי: כל 10 דקות מוקדמות יותר של צנתור מוסיפות בממוצע 39 ימי חיים בלי נכות [9], ובודקים שזמני התגובה הוגנים בין קבוצות מטופלים.
+- חברתי: כל 10 דקות מוקדמות יותר של צנתור מוסיפות בממוצע 39 ימי חיים בלי נכות (טווח חיזוי 95%: 23–53 ימים) [9], ובודקים שזמני התגובה הוגנים בין קבוצות מטופלים.
 
 | עיקרון מההרצאה | אצלנו | בשלב |
 | --- | --- | --- |
-| 1. Carbon – יעילות פחמן | מודדים צריכת ענן לכל 100 התראות ומציגים אותה בלוח הבקרה | 2 |
-| 2. Energy – יעילות אנרגטית | מונע אירועים: המערכת פועלת כשמגיעה התראה ולא בודקת כל שנייה | 1 |
+| 1. Carbon – יעילות פחמן | מודדים זמן עיבוד ועלות ענן לכל 100 התראות מיומן האירועים שלנו, מעריכים מהם את הפחמן ומציגים אותו בלוח הבקרה. כלי הפחמן של ספקי הענן מדווחים פעם בחודש, באיחור של כ-3 חודשים וברזולוציה של 1 ק"ג, ולכן בעומס שלנו יראו 0 [57] | 2 |
+| 2. Electricity – חשמל | מונע אירועים: המערכת פועלת כשמגיעה התראה ולא בודקת כל שנייה | 1 |
 | 3. Carbon intensity – חשמל נקי | אזור הענן נבחר קודם לפי חוקי פרטיות ומהירות, ורק אז לפי עוצמת פחמן | 3 |
 | 4. Embodied carbon – חומרה | בלי חומרה חדשה: עובדים על הטלפונים והמחשבים הקיימים | 1 |
-| 5. Energy proportionality – ניצול | כ-50 מקרי שבץ ביום בכל ישראל [42], ולכן שירות משותף לכמה בתי חולים במקום שרת לכל אחד | 4 |
-| 6. Network efficiency – רשת | שולחים רק מזהה, זמן ותפקיד. סריקת ה-CT נשארת ב-Viz.ai | 1 |
+| 5. Energy proportionality – ניצול | לכל היותר כ-50 מקרי שבץ ביום בכל ישראל (18,373 / 365) [42], ורק חלקם יפעילו התראה, ולכן שירות משותף לכמה בתי חולים במקום שרת לכל אחד | 4 |
+| 6. Networking – רשת | שולחים רק מזהה, זמן ותפקיד. סריקת ה-CT נשארת ב-Viz.ai | 1 |
 | 7. Demand shaping – התאמת ביקוש | סימולציות ודוחות רצים בשעות של חשמל נקי. התראה לעולם לא מחכה | 2 |
-| 8. Optimization – שיפור בצעדים | מודדים קודם, ואז משפרים את הרכיב הכי יקר בכל גרסה | 2–5 |
+| 8. Measurement and optimization – מדידה ושיפור | מודדים קודם, ואז משפרים את הרכיב הכי יקר בכל גרסה | 2–5 |
 
 איפה הקיימות מתנגשת עם הבטיחות: רכיב ההתראה נשאר פעיל תמיד, גם אם זה פחות חסכוני, כי איחור עולה בבריאות. אצלנו הבטיחות קודמת.
 
@@ -103,6 +105,8 @@ This continues [[Assignment 07|Assignment-07-PESTLE-SWOT]]. PESTLE, SWOT and TOW
 | 3. Pilot preparation | In parallel, by month 12 | First real adapter, security, regulatory advice, ethics approval | WO, WT | One hospital has signed, and the regulatory route is clear |
 | 4. Pilot | Year 2 | Run in parallel with no live escalation, then go live at one centre and one referring hospital | WO | The KPIs in section 3 |
 | 5. Sales | Year 3 | Self-service connection, value report, second adapter | SO, ST | 3 paying hospitals |
+
+**Green decisions in the roadmap (Hiba, #43):** Stage 1: event-driven processing, and storing only an ID, times and roles. Stage 2: simulations and reports run when electricity is cleaner, and compute time and cost per 100 alerts are shown on the dashboard. Stage 3: the cloud region is chosen by privacy and speed first, then by carbon intensity. The alert component itself never waits.
 
 ### 3. KPIs and validation (Joelle, #42)
 
