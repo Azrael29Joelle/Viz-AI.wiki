@@ -46,10 +46,10 @@
 | --- | --- | --- | --- |
 | בר מדידה | 11 מרכזים בישראל [42] | בארה"ב 2,038 בתי חולים הוסמכו כמרכז שבץ ראשוני ומעלה, כולל מרכזי צנתור [41] | מעט גופים: משרד הבריאות, קופות, רשתות |
 | נגישות | גבוהה: מעט מנהלי יחידות, כנסים מקצועיים | בינונית: דרך המרכז שאליו הם מעבירים חולים | נמוכה: מכרזים ותהליך ארוך |
-| רווחיות | בישראל לבד קטנה: 11 × €40,000 = €440,000 בשנה | גדולה בחו"ל: 2,038 × €40,000 ≈ €81.5 מיליון בשנה (תקרה תיאורטית) | חוזה אחד גדול, אבל לא ודאי |
+| רווחיות | בישראל לבד קטנה: 11 × €15,000 = €165,000 בשנה | גדולה בחו"ל: 2,038 × €15,000 ≈ €30.6 מיליון בשנה (תקרה תיאורטית) | חוזה אחד גדול, אבל לא ודאי |
 | בר ביצוע | כן, לשם מכוון הפיילוט | כן, אחרי שיש מרכז ממליץ | בהמשך |
 
-שוק היעד הראשון: פלח א', מרכזי צנתור. ישראל היא שוק להוכחה, לא שוק שמספיק לרווח. €40,000 הוא מחיר טיוטה שלנו, לא מחיר שנבדק.
+שוק היעד הראשון: פלח א', מרכזי צנתור. ישראל היא שוק להוכחה, לא שוק שמספיק לרווח. €15,000 הוא מחיר טיוטה שלנו, לא מחיר שנבדק.
 
 למה הבעיה אמיתית בישראל (מבקר המדינה, יולי 2024 [42]):
 - כ-18,400 מקרי שבץ ב-2020, ומחסור של 36% בנוירולוגים בבתי חולים (2024).
@@ -88,7 +88,7 @@ B2B: מוכרים מנוי שנתי לארגון (בית חולים). זה לא 
 | P | ההחלטה שלנו |
 | --- | --- |
 | Product – מוצר | שכבה ניטרלית מעל מערכות קיימות: הסלמה, ציר זמן, סימולציה, דוח ערך. "התראה משנית" שלא מחליפה את Viz.ai |
-| Price – מחיר | מנוי שנתי. טיוטה: €40,000 + €15,000 הקמה. אזהרה: במסמך של CMS על Viz.ai חישוב הדוגמה הוא $25,000 בשנה לבית חולים [51], כלומר תוסף יקר יותר מהמוצר שעליו הוא יושב. צריך לבדוק מחיר נמוך יותר |
+| Price – מחיר | מנוי שנתי: €15,000 + €5,000 הקמה. הורדנו מ-€40,000, כי במסמך של CMS על Viz.ai חישוב הדוגמה הוא $25,000 בשנה לבית חולים [51], ותוסף צריך לעלות פחות מהמוצר שעליו הוא יושב. נקודת האיזון לבית החולים: כ-49 דקות שנחסכות בשנה |
 | Place – מקום | מכירה ישירה למרכזי צנתור, ואז לבתי החולים שמעבירים אליהם. בהמשך שותפות עם ספק קיים |
 | Promotion – קידום | הדגמה על נתונים סינתטיים, כנסי שבץ, פרסום תוצאות הפיילוט |
 | People – אנשים | איש הצלחת לקוח אחד לכל בית חולים, ורופא או רכזת שבץ כ"מוביל פנימי" |
@@ -195,10 +195,10 @@ This is a business market, so we segment by type of centre, size and location.
 | --- | --- | --- | --- |
 | Measurable | 11 centres in Israel [42] | In the US, 2,038 hospitals were certified as a primary stroke centre or higher, including thrombectomy centres [41] | Few bodies: Ministry of Health, health funds, networks |
 | Accessible | High: few unit heads, professional conferences | Medium: through the hub they transfer to | Low: tenders, long process |
-| Profitable | Small in Israel alone: 11 × €40,000 = €440,000 a year | Large abroad: 2,038 × €40,000 ≈ €81.5M a year (theoretical ceiling) | One big contract, but uncertain |
+| Profitable | Small in Israel alone: 11 × €15,000 = €165,000 a year | Large abroad: 2,038 × €15,000 ≈ €30.6M a year (theoretical ceiling) | One big contract, but uncertain |
 | Actionable | Yes, the pilot is aimed here | Yes, once a hub recommends us | Later |
 
-**First target: segment A, thrombectomy centres.** Israel is a market for proof, not a market big enough for profit. The €40,000 is our draft price, not a tested one.
+**First target: segment A, thrombectomy centres.** Israel is a market for proof, not a market big enough for profit. The €15,000 is our draft price, not a tested one.
 
 **Why the problem is real in Israel** (State Comptroller, July 2024 [42]):
 - About 18,400 stroke cases in 2020, and a 36% shortfall of hospital neurologists (2024).
@@ -237,7 +237,7 @@ This is a business market, so we segment by type of centre, size and location.
 | P | Our decision |
 | --- | --- |
 | Product | A neutral layer on top of existing systems: escalation, timeline, simulation, value report. A "secondary alert" that does not replace Viz.ai |
-| Price | Yearly subscription. Draft: €40,000 + €15,000 setup. **Warning:** the worked example in the CMS document on Viz.ai uses $25,000 a year per hospital [51], so our add-on would cost more than the product it sits on. A lower price should be tested |
+| Price | Yearly subscription: €15,000 + €5,000 setup. We lowered it from €40,000 because the worked example in the CMS document on Viz.ai uses $25,000 a year per hospital [51], and an add-on should cost less than the product it sits on. Break-even for the hospital: about 49 minutes saved a year |
 | Place | Direct sales to thrombectomy centres, then the hospitals that transfer to them. Later, a partnership with an existing vendor |
 | Promotion | A demo on synthetic data, stroke conferences, publishing the pilot results |
 | People | One customer-success person per hospital, plus a doctor or stroke coordinator as the internal champion |
@@ -323,7 +323,7 @@ Claude (Anthropic) read the lecture file, searched public sources and wrote this
 
 ## Open items
 - [ ] Each owner checks their part (table at the top) and opens every source they present
-- [ ] **Price:** is €40,000 still right, given the $25,000 worked example for Viz.ai itself [51]? Changing it also changes the ROI file
+- [x] **Price:** lowered to €15,000 + €5,000 (16 Dec 2026); ROI file and business-model pages updated
 - [ ] Confirm with Viz.ai whether it escalates unanswered alerts (#11). Its homepage has a customer quote about "requiring responses within the app" [44]
 - [ ] Find out whether any vendor simulates escalation rules. We found none, but we only checked public pages
 - [ ] [43] was read as an abstract only

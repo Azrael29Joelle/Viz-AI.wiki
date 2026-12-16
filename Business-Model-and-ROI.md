@@ -18,25 +18,25 @@
 | Who pays | The hospital or its health-system group |
 | Who uses it | On-call stroke doctors and nurses (app), stroke-unit and hospital managers (dashboard, simulation, ROI report) |
 | What they buy | Yearly SaaS subscription per hospital + one-time setup (FHIR integration, training) |
-| Draft price | €40,000 / year + €15,000 setup *(our assumption, to test in #12 and #14)* |
+| Draft price | €15,000 / year + €5,000 setup *(lowered from €40,000 + €15,000 on 16 Dec 2026, below the $25,000 worked example for Viz.ai itself [51]; still our assumption)* |
 | Channel | Stroke centres first, then their spoke hospitals; later a partnership with Viz.ai |
 
 ## ROI base case
 120 thrombectomy patients/year × 20% alerts unanswered × (30 min lost × 70% recovered) = **504 minutes saved/year** → × €309 [8] = **€155,736** health value + €5,283 from 2 extra thrombectomies [10] = **€161,019/year**.
-ROI from year 2: **+303%** (about €4 per €1). **Break-even: about 130 minutes saved per year**, about 1 minute per treated patient.
+ROI from year 2: **+973%** (about €10.7 per €1). **Break-even: about 49 minutes saved per year**, under half a minute per treated patient.
 
 ## Scenarios
 | | Cautious | Base | Optimistic |
 | --- | --- | --- | --- |
 | Minutes saved / year | 90 | 504 | 1,530 |
 | Value / year | €27,810 | €161,019 | €485,978 |
-| ROI from year 2 | −30% | +303% | +1,115% |
+| ROI from year 2 | +85% | +973% | +3,140% |
 
 ## Revenue for the financial plan
 | | Y1 | Y2 | Y3 | Y4 | Y5 |
 | --- | --- | --- | --- | --- | --- |
 | Paying hospitals | 0 | 1 | 3 | 6 | 10 |
-| Revenue | – | €55,000 | €150,000 | €285,000 | €460,000 |
+| Revenue | – | €20,000 | €55,000 | €105,000 | €170,000 |
 
 ## How to talk about the value
 - €309/minute is a **net monetary benefit** (QALYs at €80,000 each, 5 years, Netherlands). It is value of care, **not hospital profit**.
