@@ -305,15 +305,15 @@ Strategy to convince the early majority:
 
 | Block | Business decision | Architecture decision | What we rejected, and why | The price |
 | --- | --- | --- | --- | --- |
-| Problem | An alert must never disappear | Timer and state are saved in a database before sending, with retries and duplicate prevention | A timer in server memory: a crash deletes the alert | More complexity and testing |
-| Solution (MVP) | Build small and fast | One system split into modules (modular monolith) | Microservices: too much operations work for a team of 4 | We split later if needed |
-| Channels | Connect to any vendor | One event format + an adapter per system, FHIR/HL7 where possible | Code written directly for Viz.ai: dependence on one vendor | Adapters need maintenance |
-| UVP | Test before go-live | The rules engine is one component that runs both live and in the simulation | Two implementations: the simulation would not match reality | Rules must be kept separate from sending |
-| Key metrics | Prove it in minutes | An append-only event log, with all KPIs computed from it | Saving only summaries: cannot be audited or recomputed | More storage |
-| Customer segments | Hospitals must trust us | No images and no patient details: an internal ID, times and roles. Separation between hospitals | Copying the patient record: privacy and regulatory risk | An ID is needed to link back to the record |
-| Revenue | Subscription per hospital | Multi-tenant: one system, settings and rules per customer | A separate installation per customer: expensive to maintain | Isolation tests are mandatory |
-| Cost | Pay for use | Event-driven cloud processing. All stroke cases in Israel are about 50 a day (18,373 / 365 [42]), a very small load | A large always-on server | Slow cold starts: the alert component stays always on, to meet the 5-second target |
-| Unfair advantage | Learn from several hospitals | The same event format everywhere, with pooled statistics only if the hospital agrees | A different format per customer | Needs consent in the contract |
+| 1. Customer segments | Hospitals must trust us | No images and no patient details: an internal ID, times and roles. Separation between hospitals | Copying the patient record: privacy and regulatory risk | An ID is needed to link back to the record |
+| 2. Problem | An alert must never disappear | Timer and state are saved in a database before sending, with retries and duplicate prevention | A timer in server memory: a crash deletes the alert | More complexity and testing |
+| 3. UVP | Test before go-live | The rules engine is one component that runs both live and in the simulation | Two implementations: the simulation would not match reality | Rules must be kept separate from sending |
+| 4. Solution (MVP) | Build small and fast | One system split into modules (modular monolith) | Microservices: too much operations work for a team of 4 | We split later if needed |
+| 5. Channels | Connect to any vendor | One event format + an adapter per system, FHIR/HL7 where possible | Code written directly for Viz.ai: dependence on one vendor | Adapters need maintenance |
+| 6. Revenue | Subscription per hospital | Multi-tenant: one system, settings and rules per customer | A separate installation per customer: expensive to maintain | Isolation tests are mandatory |
+| 7. Cost | Pay for use | Event-driven cloud processing. All stroke cases in Israel are at most about 50 a day (18,373 / 365 [42]), and only some of them trigger an alert: a very small load | A large always-on server | Slow cold starts: the alert component stays always on, to meet the 5-second target |
+| 8. Key metrics | Prove it in minutes | An append-only event log, with all KPIs computed from it | Saving only summaries: cannot be audited or recomputed | More storage |
+| 9. Unfair advantage | Learn from several hospitals | The same event format everywhere, with pooled statistics only if the hospital agrees | A different format per customer | Needs consent in the contract |
 
 ## Sources
 Numbers follow `docs/references.md`. New for this page: [38]-[56]. Vendor pages [20]-[30], [44]-[48], [52]-[56] are the companies' own claims.
