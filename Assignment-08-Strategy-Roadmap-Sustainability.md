@@ -122,30 +122,32 @@ This continues [[Assignment 07|Assignment-07-PESTLE-SWOT]]. PESTLE, SWOT and TOW
 **The three dimensions:**
 - **Environmental:** a small system, with no images and no AI model training.
 - **Economic:** we pay for cloud by use, and one code base serves all hospitals.
-- **Social:** every 10 minutes of earlier thrombectomy adds 39 days of disability-free life on average [9], and we check that response times are fair across patient groups.
+- **Social:** every 10 minutes of earlier thrombectomy adds 39 days of disability-free life on average (95% prediction interval 23–53 days) [9], and we check that response times are fair across patient groups.
 
 | Principle from the lecture | In our system | Stage |
 | --- | --- | --- |
-| 1. Carbon | Measure cloud use per 100 alerts and show it on the dashboard | 2 |
-| 2. Energy | Event-driven: the system works when an alert arrives instead of checking every second | 1 |
+| 1. Carbon | Measure compute time and cloud cost per 100 alerts from our own event log, estimate carbon from them, and show it on the dashboard. Provider carbon tools report monthly, about 3 months late, at 1 kg resolution, so at our load they would show 0 [57] | 2 |
+| 2. Electricity | Event-driven: the system works when an alert arrives instead of checking every second | 1 |
 | 3. Carbon intensity | The cloud region is chosen by privacy law and speed first, then by carbon intensity | 3 |
 | 4. Embodied carbon | No new hardware: we run on existing phones and computers | 1 |
-| 5. Energy proportionality | About 50 stroke cases a day in all of Israel [42], so one shared service for several hospitals instead of a server for each | 4 |
-| 6. Network efficiency | We send only an ID, a time and a role. The CT scan stays in Viz.ai | 1 |
+| 5. Energy proportionality | At most about 50 stroke cases a day in all of Israel (18,373 / 365) [42]; only some of them will trigger an alert, so one shared service for several hospitals instead of a server for each | 4 |
+| 6. Networking | We send only an ID, a time and a role. The CT scan stays in Viz.ai | 1 |
 | 7. Demand shaping | Simulations and reports run when electricity is cleaner. An alert never waits | 2 |
-| 8. Optimization | Measure first, then improve the most expensive component in each version | 2–5 |
+| 8. Measurement and optimization | Measure first, then improve the most expensive component in each version | 2–5 |
 
 **Where sustainability conflicts with safety:** the alert component is always on, even though that saves less energy, because a delay costs health. For us, safety comes first.
 
 **Three green decisions that go into the roadmap:** (1) event-driven processing, (2) storing only times and roles, (3) running simulations when electricity is cleaner.
 
 ## Sources
-Numbers follow `docs/references.md`. New for this page: [42], [46]. The timeline and targets come from [our goals page](https://github.com/Azrael29Joelle/Viz-AI/blob/main/docs/vision/vision-mission-values-goals.md). The 8 principles are from the lecture slides.
+Numbers follow `docs/references.md`. New for this page: [42], [46], [57].
+
+[57] Amazon Web Services, "Understanding the Customer Carbon Footprint Tool (CCFT)," AWS Billing User Guide. [Online]. Available: https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ccft-overview.html (vendor documentation: monthly data, about 3 months delay, 1 kgCO2e resolution). Number to confirm with Joelle: docs/references.md ends at [51], the wiki uses [52]-[56]. The timeline and targets come from [our goals page](https://github.com/Azrael29Joelle/Viz-AI/blob/main/docs/vision/vision-mission-values-goals.md). The 8 principles are from the lecture slides.
 
 ## AI use
 Claude (Anthropic) read the lecture file and wrote this first draft on 14 Dec 2026. Each owner must check, correct and rewrite their part, then add a row to Appendix C.
 
 ## Open items
 - [ ] Joelle: check the decisions and the roadmap against Cleo's 2.4/2.5 plan
-- [ ] Hiba: check the 8 principles, and whether cloud use per 100 alerts can really be measured with the provider we choose
+- [ ] Hiba: check the 8 principle names against the lecture slides. Cloud carbon per 100 alerts cannot be read directly from the provider tool (monthly, 1 kg resolution [57]), so we estimate it from compute time and cost in our own log (16 Dec 2026)
 - [ ] Update the TOWS slide if the team agrees that the simulation leads
