@@ -27,42 +27,32 @@
 
 המשפט המרכזי: הסלמת התראות כבר קיימת בשוק. מה שאנחנו מציעים הוא לבדוק את כללי ההסלמה של בית החולים בסימולציה לפני שמפעילים אותם, ולהוכיח בדקות מה השתנה.
 
-### 1. צרכן מול לקוח (קליאו, #44)
+### 1. משתמש, לקוח ומוטב (קליאו, #44)
 
-| תפקיד | מי זה אצלנו | מה חשוב לו |
+| תפקיד | מי אצלנו | מה חשוב לו |
 | --- | --- | --- |
-| צרכן (משתמש) | רופא שבץ תורן, אחות מיון, רכזת שבץ | התראה אחת ברורה, בלי רעש נוסף |
-| לקוח (משלם) | הנהלת בית החולים או רשת בתי החולים | ערך מוכח, סיכון נמוך, מחיר ברור |
-| משפיעים על ההחלטה | מנהל יחידת השבץ, מחלקת מחשוב, רכש | חיבור פשוט, אבטחת מידע, עמידה בנהלים |
-| נהנה בסוף | המטופל | פחות דקות עד הטיפול |
+| משתמשים | רופאי שבץ תורנים, צוות סיעודי במיון ורכזי שבץ | התראה ברורה, סטטוס אישור קבלה גלוי ועומס הודעות שאפשר לנהל |
+| לקוח משלם | בית החולים או רשת בתי החולים | הוכחה שהפתרון מתאים לתהליך העבודה, מחיר ברור ותוכנית הטמעה מעשית |
+| שותפים בהחלטת הרכישה | הנהלת יחידת השבץ, מערכות מידע, אבטחת מידע ורכש | התאמה קלינית, היתכנות החיבור למערכות, הגנת מידע ותמיכה |
+| מוטב | המטופל | תיאום בזמן בין אנשי הצוות המטפל |
 
-המשמעות: הרופא לא משלם וההנהלה לא מקבלת את ההתראות. לכן המסר לרופא הוא "לא תישאר לבד עם התראה", והמסר להנהלה הוא "נראה לך איפה אובדות הדקות".
+לצוות הקליני הערך המוצע הוא לדעת אם התקבל אישור קבלה של התראה דחופה ולמי היא תועבר בהמשך. להנהלה הערך המוצע הוא לבדוק מראש כללי הסלמה ולראות כיצד הם משפיעים על זמני אישור הקבלה ועל עומס ההודעות.
 
 ### 2. פילוח שוק (קליאו, #44)
 
-השוק הוא ארגוני, ולכן פילחנו לפי סוג המרכז, גודל ומיקום.
+הפילוח מבוסס על תפקיד הארגון בתהליך הטיפול בשבץ ועל הדרך שבה יוכל לרכוש ולהטמיע את התוכנה.
 
-| תנאי לפילוח יעיל | א. מרכזי צנתור (hub) | ב. בתי חולים בלי צנתור (spoke) | ג. רשתות וגופים ארציים |
-| --- | --- | --- | --- |
-| בר מדידה | 11 מרכזים בישראל [42] | בארה"ב 2,038 בתי חולים הוסמכו כמרכז שבץ ראשוני ומעלה, כולל מרכזי צנתור [41] | מעט גופים: משרד הבריאות, קופות, רשתות |
-| נגישות | גבוהה: מעט מנהלי יחידות, כנסים מקצועיים | בינונית: דרך המרכז שאליו הם מעבירים חולים | נמוכה: מכרזים ותהליך ארוך |
-| רווחיות | בישראל לבד קטנה: 11 × €15,000 = €165,000 בשנה | גדולה בחו"ל: 2,038 × €15,000 ≈ €30.6 מיליון בשנה (תקרה תיאורטית) | חוזה אחד גדול, אבל לא ודאי |
-| בר ביצוע | כן, לשם מכוון הפיילוט | כן, אחרי שיש מרכז ממליץ | בהמשך |
+| פלח | מדיד | נגיש | בעל פוטנציאל לרווחיות | בר־ביצוע |
+| --- | --- | --- | --- | --- |
+| מרכזי צנתור מוח (Hub) | מזהים בתי חולים לפי היכולת לבצע צנתור מוח. בדוח מבקר המדינה מ־2024 דווח על 11 מרכזים בישראל [42]. | פונים למנהלי יחידות שבץ ולצוותי חדשנות בבתי החולים כדי להציע הדגמה. | מנוי עשוי לכסות את עלויות החיבור והתמיכה, בהתאם לנכונות לשלם ולעלות ההטמעה. | מתחילים בסימולציה של סבב הכוננות וכללי ההסלמה של המרכז. |
+| בתי חולים מפנים (Spoke) | משתמשים ברשימת בתי החולים שמפנים מקרי חשד לשבץ למרכז שישתתף בפיילוט. | מבקשים ממרכז הצנתור לחבר אותנו לבתי החולים המפנים. | הטמעה משותפת עשויה להוזיל עלויות. יש לבדוק אם כל בית חולים ידרוש חיבור ותמיכה נפרדים. | מרחיבים את הפיילוט לבית חולים מפנה ובודקים כיצד ההתראה עוברת בין בתי החולים. |
+| רשתות בתי חולים וגופי בריאות ציבוריים | מזהים גופים שיכולים להוביל הטמעה בכמה אתרים וממפים את מספר האתרים בכל גוף. | פונים להנהלת הרשת דרך בית חולים שותף ומבררים את מסלול הרכש. | חוזה לכמה אתרים עשוי לחלק את עלויות ההטמעה. לפני תמחור בודקים את עלויות הרכש, ההתאמה והתמיכה. | מציגים את תוצאות הפיילוט ומציעים פריסה הדרגתית באתרים המשתתפים. |
 
-שוק היעד הראשון: פלח א', מרכזי צנתור. ישראל היא שוק להוכחה, לא שוק שמספיק לרווח. €15,000 הוא מחיר טיוטה שלנו, לא מחיר שנבדק.
-
-למה הבעיה אמיתית בישראל (מבקר המדינה, יולי 2024 [42]):
-- כ-18,400 מקרי שבץ ב-2020, ומחסור של 36% בנוירולוגים בבתי חולים (2024).
-- בשישה מתוך 11 מרכזי הצנתור יש מומחה אחד בלבד.
-- זמן ההעברה החציוני ממיון של בית חולים בלי צנתור לבית חולים עם צנתור היה 174–192 דקות, מול המלצה של 120.
-- כמחצית מהחולים שהועברו לצנתור ב-2019–2021 לא עברו אותו, בעיקר כי חלון הזמן נסגר.
-
-שימו לב: הדוח לא מודד התראות שלא נענו. הוא מראה שהדקות אובדות, לא שהסיבה היא התראה ללא מענה.
+שוק היעד הראשון הוא מרכז צנתור מוח בישראל שכבר משתמש בהתראות דיגיטליות ושיש בו מוביל קליני שמוכן לקדם פיילוט. כך אפשר לבדוק בסימולציה תהליך כוננות מוגדר ובהמשך לפנות לבתי החולים המפנים אם הפיילוט יציג ערך.
 
 ### 3. מודל עסקי (קליאו, #44)
 
-B2B: מוכרים מנוי שנתי לארגון (בית חולים). זה לא B2C כי המטופל לא קונה ולא משתמש, ולא B2B2C כי אין צרכן פרטי שמקבל את המוצר דרך בית החולים. בעתיד ייתכן B2G: מנכ"ל משרד הבריאות החליט ב-2021 להקים מרכז שליטה ארצי לצנתורים, והוא עדיין לא הוקם בסוף תקופת הביקורת [42].
-
+המודל הראשוני הוא B2B. בית החולים או הרשת מתקשרים בחוזה לרכישת התוכנה, והצוות משתמש בה לתיאום הטיפול בהתראות דחופות. ההצעה היא מנוי שנתי לכל בית חולים ודמי הקמה חד־פעמיים עבור הגדרה, חיבור למערכות והדרכה. המטופלים נהנים מהשיפור האפשרי בתהליך, והעסקה מתבצעת מול הארגון. בהמשך אפשר לבחון הסכם לכמה אתרים מול רשת בתי חולים או גוף בריאות ציבורי.
 ### 4. ניתוח מתחרים (דועאא, #45)
 
 ✓ = מתועד במקור ציבורי · ? = לא מצאנו תיעוד ציבורי (לא הוכחה שאין) · מתוכנן = אצלנו, עדיין לא נבנה · נבדק ב-16.12.2026
@@ -83,19 +73,17 @@ B2B: מוכרים מנוי שנתי לארגון (בית חולים). זה לא 
 3. היכולת שלא מצאנו אצל אף מתחרה היא סימולציה של כללי ההסלמה של בית החולים לפני שמפעילים אותם. זה הבידול שצריך להוביל במצגת.
 4. נתון ה-22 ל-2 דקות מראה שהבעיה קיימת ושיש מי שקונה פתרון [46].
 
-### 5. תמהיל השיווק: 4P ו-7P (קליאו, #44)
+### 5. תמהיל השיווק: מ־4P ל־7P (קליאו, #44)
 
-| P | ההחלטה שלנו |
+| מרכיב | ההחלטה שלנו |
 | --- | --- |
-| Product – מוצר | שכבה ניטרלית מעל מערכות קיימות: הסלמה, ציר זמן, סימולציה, דוח ערך. "התראה משנית" שלא מחליפה את Viz.ai |
-| Price – מחיר | מנוי שנתי: €15,000 + €5,000 הקמה. הורדנו מ-€40,000, כי במסמך של CMS על Viz.ai חישוב הדוגמה הוא $25,000 בשנה לבית חולים [51], ותוסף צריך לעלות פחות מהמוצר שעליו הוא יושב. נקודת האיזון לבית החולים: כ-49 דקות שנחסכות בשנה |
-| Place – מקום | מכירה ישירה למרכזי צנתור, ואז לבתי החולים שמעבירים אליהם. בהמשך שותפות עם ספק קיים |
-| Promotion – קידום | הדגמה על נתונים סינתטיים, כנסי שבץ, פרסום תוצאות הפיילוט |
-| People – אנשים | איש הצלחת לקוח אחד לכל בית חולים, ורופא או רכזת שבץ כ"מוביל פנימי" |
-| Process – תהליך | הטמעה ב-4 צעדים: מיפוי תורנויות, סימולציה, הפעלה במקביל (בלי הסלמה אמיתית), הפעלה מלאה |
-| Physical evidence – ראיות | לוח בקרה, הסכם רמת שירות (יעד זמינות 99.9%), דוח חודשי, סיפור מקרה מהפיילוט |
-
-4P הוא מה שמוכרים. 7P הוא למה נשארים: בלי תהליך ואנשים, הצוות יכבה את ההתראות.
+| Product – מוצר | תוסף תוכנה שנועד לפעול לצד מערכת ההתראות הקיימת. הוא מדמה את כללי ההסלמה לפני ההפעלה ומציג את זמני אישור הקבלה ואת עומס ההודעות. |
+| Price – מחיר | מנוי שנתי לבית חולים ודמי הקמה חד־פעמיים. בשיחות לקראת הפיילוט נבדוק נכונות לשלם ואת עלויות החיבור, ההדרכה והתמיכה השוטפת. |
+| Place – הפצה | מכירה ישירה למרכזי צנתור והגעה לבתי חולים מפנים דרך המרכז שאליו הם מפנים. לאחר הפיילוט נבחן הפצה דרך ספקי תוכנה קלינית קיימים. |
+| Promotion – קידום | הדגמה על התראות סינתטיות. כשיהיו תוצאות מדודות מהפיילוט, נציג אותן למנהלי יחידות שבץ, לצוותי חדשנות ולקהלים מקצועיים. |
+| People – אנשים | איש קשר מטעמנו להטמעה ותמיכה, ומוביל קליני מטעם בית החולים לבדיקת הכללים ולהדרכת הצוות. |
+| Process – תהליך | מיפוי הכוננויות, סימולציה של כללי ההסלמה, הרצה במצב צל ללא שליחת התראות הסלמה בפועל, וקבלת אישור בית החולים לפני הפעלה חיה. |
+| Physical Evidence – ראיות מוחשיות | לוח בקרה להדגמה, דוח סימולציה לדוגמה ותנאי תמיכה כתובים. לאחר הפיילוט נציג תיאור מקרה עם נתוני הבסיס, השינוי שנמדד ושיטת המדידה. |
 
 ### 6. מחזור חיי מוצר ו-BCG (דועאא, #45)
 
@@ -176,41 +164,32 @@ BCG: אנחנו סימן שאלה (Question Mark).
 
 **The main message:** alert escalation already exists in the market. What we offer is testing a hospital's escalation rules in a simulation before switching them on, and proving in minutes what changed.
 
-### 1. Consumer vs. customer (Cleo, #44)
+### 1. User, customer, and beneficiary (Cleo, #44)
 
-| Role | Who it is for us | What they care about |
+| Role | Who | What matters to them |
 | --- | --- | --- |
-| Consumer (user) | On-call stroke doctor, ER nurse, stroke coordinator | One clear alert, no extra noise |
-| Customer (payer) | Hospital or hospital-network management | Proven value, low risk, a clear price |
-| Influencers | Head of the stroke unit, IT, procurement | Easy integration, security, compliance |
-| Final beneficiary | The patient | Fewer minutes to treatment |
+| Users | On-call stroke clinicians, emergency department nurses, and stroke coordinators | Clear alerts, a visible acknowledgment status, and a manageable volume of notifications |
+| Paying customer | The hospital or hospital network | Evidence that the workflow fits its needs, clear pricing, and a realistic implementation plan |
+| Purchase stakeholders | Stroke-unit leadership, IT, information security, and procurement | Clinical fit, integration feasibility, data protection, and support |
+| Beneficiary | The patient | Timely coordination across the care team |
 
-**What it means:** the doctor doesn't pay, and the manager doesn't receive the alerts. So the message to doctors is "you are never alone with an alert", and the message to management is "we show you where the minutes go".
+For clinicians, the proposed benefit is knowing whether an urgent alert has been acknowledged and who receives it next. For hospital management, the proposed benefit is being able to test escalation rules and review their effect on acknowledgment times and notification volume.
 
-### 2. Segmentation (Cleo, #44)
+### 2. Market segmentation (Cleo, #44)
 
-This is a business market, so we segment by type of centre, size and location.
+We segment the market by each organization's role in the stroke pathway and how it would purchase and deploy the software.
 
-| Condition for a useful segment | A. Thrombectomy centres (hubs) | B. Hospitals without thrombectomy (spokes) | C. Networks and national bodies |
-| --- | --- | --- | --- |
-| Measurable | 11 centres in Israel [42] | In the US, 2,038 hospitals were certified as a primary stroke centre or higher, including thrombectomy centres [41] | Few bodies: Ministry of Health, health funds, networks |
-| Accessible | High: few unit heads, professional conferences | Medium: through the hub they transfer to | Low: tenders, long process |
-| Profitable | Small in Israel alone: 11 × €15,000 = €165,000 a year | Large abroad: 2,038 × €15,000 ≈ €30.6M a year (theoretical ceiling) | One big contract, but uncertain |
-| Actionable | Yes, the pilot is aimed here | Yes, once a hub recommends us | Later |
+| Segment | Measurable | Accessible | Potentially profitable | Actionable |
+| --- | --- | --- | --- | --- |
+| Thrombectomy centers (hubs) | Identify sites by thrombectomy capability. The Israeli State Comptroller's 2024 audit reported 11 centers [42]. | Approach stroke-unit leads and hospital innovation teams for a demo. | A subscription may cover integration and support if hospitals are willing to pay and onboarding costs are manageable. | Start with a simulation of the hub's on-call roster and escalation rules. |
+| Referring hospitals (spokes) | Use the pilot hub's referral roster to identify hospitals that transfer suspected stroke cases to it. | Ask the hub to introduce us to its referring hospitals. | A shared deployment may lower onboarding costs. Check whether each spoke needs its own integration and support. | Extend the pilot to a referring hospital and test the alert handoff between hospitals. |
+| Hospital networks and public health bodies | Identify organizations able to sponsor a multi-site rollout and count the sites each could cover. | Approach network leadership through an existing hospital partner and identify the procurement route. | A multi-site agreement could spread implementation costs. Assess procurement, configuration, and support costs before quoting. | Use pilot results to propose a phased rollout across participating sites. |
 
-**First target: segment A, thrombectomy centres.** Israel is a market for proof, not a market big enough for profit. The €15,000 is our draft price, not a tested one.
-
-**Why the problem is real in Israel** (State Comptroller, July 2024 [42]):
-- About 18,400 stroke cases in 2020, and a 36% shortfall of hospital neurologists (2024).
-- Six of the 11 thrombectomy centres have only one specialist.
-- The median transfer time from the ER of a non-thrombectomy hospital to a thrombectomy hospital was 174–192 minutes, against a recommended 120.
-- About half of the patients transferred for thrombectomy in 2019–2021 did not get it, mainly because the time window closed.
-
-**Careful:** the report does not measure unanswered alerts. It shows that minutes are lost, not that unanswered alerts are the cause.
+Our first target is an Israeli thrombectomy center with an existing digital alert workflow and a stroke lead willing to sponsor a pilot. This gives us a defined on-call workflow to simulate and a route to referring hospitals if the pilot demonstrates value.
 
 ### 3. Business model (Cleo, #44)
 
-**B2B:** we sell a yearly subscription to an organization (a hospital). It is not B2C, because the patient neither buys nor uses it. It is not B2B2C, because no private consumer receives the product through the hospital. B2G is possible later: in 2021 the Ministry of Health's Director-General decided to set up a national control centre for thrombectomy, and it had not been established by the end of the audit [42].
+Our initial model is B2B. A hospital or hospital network contracts for the software, and its staff use it to coordinate urgent alerts. We propose an annual subscription per hospital plus a one-time setup fee for configuration, integration, and training. Patients benefit from the workflow without receiving a separate consumer product. A future multi-site agreement could be sold to a hospital network or public health body.
 
 ### 4. Competitor analysis (Doaa, #45)
 
@@ -232,19 +211,17 @@ This is a business market, so we segment by type of centre, size and location.
 3. The capability we found at no competitor is simulating the hospital's own escalation rules before switching them on. This should lead the presentation.
 4. The 22-to-2-minute figure shows that the problem exists and that hospitals buy solutions for it [46].
 
-### 5. Marketing mix: 4P and 7P (Cleo, #44)
+### 5. Marketing mix: 4P to 7P (Cleo, #44)
 
 | P | Our decision |
 | --- | --- |
-| Product | A neutral layer on top of existing systems: escalation, timeline, simulation, value report. A "secondary alert" that does not replace Viz.ai |
-| Price | Yearly subscription: €15,000 + €5,000 setup. We lowered it from €40,000 because the worked example in the CMS document on Viz.ai uses $25,000 a year per hospital [51], and an add-on should cost less than the product it sits on. Break-even for the hospital: about 49 minutes saved a year |
-| Place | Direct sales to thrombectomy centres, then the hospitals that transfer to them. Later, a partnership with an existing vendor |
-| Promotion | A demo on synthetic data, stroke conferences, publishing the pilot results |
-| People | One customer-success person per hospital, plus a doctor or stroke coordinator as the internal champion |
-| Process | Four-step onboarding: map the on-call roster, simulate, run in parallel (no live escalation), go live |
-| Physical evidence | Dashboard, service-level agreement (99.9% uptime target), monthly report, pilot case study |
-
-4P is what we sell. 7P is why they stay: without process and people, staff will mute the alerts.
+| Product | A software add-on designed to work alongside the hospital's existing alert system. It simulates on-call escalation rules before deployment and reports acknowledgment times and notification volume. |
+| Price | An annual hospital subscription plus a one-time setup fee. Validate willingness to pay and the cost of integration, training, and ongoing support during pilot discussions. |
+| Place | Sell directly to thrombectomy centers, then reach referring hospitals through their hub. Explore distribution through existing clinical software vendors after the pilot. |
+| Promotion | Demonstrate the product with synthetic alerts. Share measured pilot results with stroke-unit leads, hospital innovation teams, and professional audiences when available. |
+| People | Assign an implementation and support contact on our side and a clinical lead at the hospital to review the rules and train staff. |
+| Process | Map the on-call workflow, simulate proposed rules, run in shadow mode without sending real escalation alerts, and seek hospital approval before enabling live escalation. |
+| Physical evidence | Give buyers a demo dashboard, a sample simulation report, and written support terms. After the pilot, provide a case study that shows the baseline, what changed, and how the results were measured. |
 
 ### 6. Product life cycle and BCG (Doaa, #45)
 
