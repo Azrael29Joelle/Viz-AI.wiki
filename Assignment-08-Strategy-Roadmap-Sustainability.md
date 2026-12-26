@@ -46,14 +46,16 @@ This continues [[Assignment 07|Assignment-07-PESTLE-SWOT]]. PESTLE, SWOT and TOW
 
 ### 3. מדדים ואימות (ג'ואל, #42)
 
-| מדד | יעד שלנו (הצעה, לא עובדה) | איך מאמתים | מה עושים אם לא עומדים |
-| --- | --- | --- | --- |
-| התראות בדיקה שהוסלמו בזמן | 100% | בדיקות אוטומטיות | לא ממשיכים לפיילוט |
-| זמן מסירת התראה | פחות מ-5 שניות | מדידה ביומן | משנים את רכיב השליחה |
-| זמן חציוני עד אישור | פחות מ-5 דקות בפיילוט | לפני ואחרי, באותו בית חולים | משנים את X או את סדר התורנים |
-| התראות שאושרו תוך 10 דקות | 98% בפיילוט | יומן האירועים | בודקים כל התראה שלא נענתה |
-| הודעות נוספות ל-100 התראות | נקבע אחרי הסימולציה | השוואה עם ובלי הסלמה | מאריכים את זמן ההמתנה |
-| דיוק הסימולציה | עד 10% מהזמנים האמיתיים | השוואה לנתוני הפיילוט | לא משתמשים בסימולציה להחלטות |
+| שלב | מדד | יעד שלנו (הצעה, לא עובדה) | איך מאמתים | מה עושים אם לא עומדים |
+| --- | --- | --- | --- | --- |
+| 1 | התראות בדיקה שהוסלמו בזמן | 100% | בדיקות אוטומטיות | לא ממשיכים לפיילוט |
+| 1 | זמן מסירת התראה | פחות מ-5 שניות | מדידה ביומן | משנים את רכיב השליחה |
+| 4 | זמן חציוני עד אישור | פחות מ-5 דקות בפיילוט | לפני ואחרי, באותו בית חולים | משנים את X או את סדר התורנים |
+| 4 | התראות שאושרו תוך 10 דקות | 98% בפיילוט | יומן האירועים | בודקים כל התראה שלא נענתה |
+| 2, 4 | הודעות נוספות ל-100 התראות | נקבע אחרי הסימולציה | השוואה עם ובלי הסלמה | מאריכים את זמן ההמתנה |
+| 4 | דיוק הסימולציה | עד 10% מהזמנים האמיתיים | השוואה לנתוני הפיילוט | לא משתמשים בסימולציה להחלטות |
+| 3 | בית חולים לפיילוט | אחד, עם מסלול רגולטורי ברור | הסכם חתום וייעוץ רגולטורי כתוב | הפיילוט לא מתחיל |
+| 5 | בתי חולים משלמים | 3 עד סוף שנה 3 | מספר החוזים החתומים | אם אין אפילו אחד, לא ממשיכים להשקיע בצורה הזו |
 
 מדד ההודעות הוא הבלם: אם ההסלמה משפרת את זמן האישור אבל מציפה את הצוות, היא נכשלה [7].
 
@@ -110,14 +112,16 @@ This continues [[Assignment 07|Assignment-07-PESTLE-SWOT]]. PESTLE, SWOT and TOW
 
 ### 3. KPIs and validation (Joelle, #42)
 
-| KPI | Our target (a proposal, not a fact) | How we validate it | What we do if we miss it |
-| --- | --- | --- | --- |
-| Test alerts escalated on time | 100% | Automated tests | No pilot |
-| Alert delivery time | Under 5 seconds | Measured in the log | Change the sending component |
-| Median time to acknowledge | Under 5 min in the pilot | Before and after, same hospital | Change X or the on-call order |
-| Alerts acknowledged within 10 min | 98% in the pilot | Event log | Review every unanswered alert |
-| Extra messages per 100 alerts | Set after the simulation | With vs. without escalation | Lengthen the waiting time |
-| Simulation accuracy | Within 10% of the real times | Compare with pilot data | Don't use the simulation for decisions |
+| Stage | KPI | Our target (a proposal, not a fact) | How we validate it | What we do if we miss it |
+| --- | --- | --- | --- | --- |
+| 1 | Test alerts escalated on time | 100% | Automated tests | No pilot |
+| 1 | Alert delivery time | Under 5 seconds | Measured in the log | Change the sending component |
+| 4 | Median time to acknowledge | Under 5 min in the pilot | Before and after, same hospital | Change X or the on-call order |
+| 4 | Alerts acknowledged within 10 min | 98% in the pilot | Event log | Review every unanswered alert |
+| 2, 4 | Extra messages per 100 alerts | Set after the simulation | With vs. without escalation | Lengthen the waiting time |
+| 4 | Simulation accuracy | Within 10% of the real times | Compare with pilot data | Don't use the simulation for decisions |
+| 3 | Pilot hospital | One, with a clear regulatory route | A signed agreement and written regulatory advice | The pilot does not start |
+| 5 | Paying hospitals | 3 by the end of year 3 | Count of signed contracts | If there is not even one, we stop investing in this form |
 
 **Extra messages is the brake:** if escalation improves acknowledgement time but floods the staff, it has failed [7].
 
@@ -152,6 +156,7 @@ Numbers follow `docs/references.md`. New for this page: [42], [46], [57].
 Claude (Anthropic) read the lecture file and wrote this first draft on 14 Dec 2026. Each owner must check, correct and rewrite their part, then add a row to Appendix C.
 
 ## Open items
-- [ ] Joelle: check the decisions and the roadmap against Cleo's 2.4/2.5 plan
+- [x] Roadmap timeline matches the goals page, which is built on Cleo's 2.4/2.5 plan (year 1 build, year 2 pilot, 3 paying hospitals by the end of year 3). KPIs linked to roadmap stages (26 Dec 2026)
+- [ ] Joelle: read sections 1-3 and put them in your own words
 - [ ] Hiba: check the 8 principle names against the lecture slides. Cloud carbon per 100 alerts cannot be read directly from the provider tool (monthly, 1 kg resolution [57]), so we estimate it from compute time and cost in our own log (16 Dec 2026)
 - [ ] Update the TOWS slide if the team agrees that the simulation leads
