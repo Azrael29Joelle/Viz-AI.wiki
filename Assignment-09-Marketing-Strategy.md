@@ -45,13 +45,13 @@
 | פלח | מדיד | נגיש | בעל פוטנציאל לרווחיות | בר־ביצוע |
 | --- | --- | --- | --- | --- |
 | מרכזי צנתור מוח (Hub) | מזהים בתי חולים לפי היכולת לבצע צנתור מוח. בדוח מבקר המדינה מ־2024 דווח על 11 מרכזים בישראל [42]. | פונים למנהלי יחידות שבץ ולצוותי חדשנות בבתי החולים כדי להציע הדגמה. | מנוי עשוי לכסות את עלויות החיבור והתמיכה, בהתאם לנכונות לשלם ולעלות ההטמעה. בישראל לבדה הפלח קטן: 11 × €15,000 = €165,000 בשנה. | מתחילים בסימולציה של סבב הכוננות וכללי ההסלמה של המרכז. |
-| בתי חולים מפנים (Spoke) | משתמשים ברשימת בתי החולים שמפנים מקרי חשד לשבץ למרכז שישתתף בפיילוט. בארה"ב 2,038 בתי חולים הוסמכו כמרכז שבץ ראשוני ומעלה, כולל מרכזי צנתור [41]. | מבקשים ממרכז הצנתור לחבר אותנו לבתי החולים המפנים. | הטמעה משותפת עשויה להוזיל עלויות. יש לבדוק אם כל בית חולים ידרוש חיבור ותמיכה נפרדים. הפוטנציאל הגדול הוא בחו"ל: 2,038 × €15,000 ≈ €30.6 מיליון בשנה (תקרה תיאורטית). | מרחיבים את הפיילוט לבית חולים מפנה ובודקים כיצד ההתראה עוברת בין בתי החולים. |
+| בתי חולים מפנים (Spoke) | משתמשים ברשימת בתי החולים שמפנים מקרי חשד לשבץ למרכז שישתתף בפיילוט. בארה"ב 2,038 בתי חולים הוסמכו בשנים 2009–2022 כמרכז שבץ ראשוני ומעלה, כולל מרכזי צנתור [41]. | מבקשים ממרכז הצנתור לחבר אותנו לבתי החולים המפנים. | הטמעה משותפת עשויה להוזיל עלויות. יש לבדוק אם כל בית חולים ידרוש חיבור ותמיכה נפרדים. הפוטנציאל הגדול הוא בחו"ל: 2,038 × €15,000 ≈ €30.6 מיליון בשנה (תקרה תיאורטית). | מרחיבים את הפיילוט לבית חולים מפנה ובודקים כיצד ההתראה עוברת בין בתי החולים. |
 | רשתות בתי חולים וגופי בריאות ציבוריים | מזהים גופים שיכולים להוביל הטמעה בכמה אתרים וממפים את מספר האתרים בכל גוף. | פונים להנהלת הרשת דרך בית חולים שותף ומבררים את מסלול הרכש. | חוזה לכמה אתרים עשוי לחלק את עלויות ההטמעה. לפני תמחור בודקים את עלויות הרכש, ההתאמה והתמיכה. | מציגים את תוצאות הפיילוט ומציעים פריסה הדרגתית באתרים המשתתפים. |
 
 שוק היעד הראשון הוא מרכז צנתור מוח בישראל שכבר משתמש בהתראות דיגיטליות ושיש בו מוביל קליני שמוכן לקדם פיילוט. כך אפשר לבדוק בסימולציה תהליך כוננות מוגדר ובהמשך לפנות לבתי החולים המפנים אם הפיילוט יציג ערך. ישראל היא שוק להוכחה, לא שוק שמספיק לרווח. €15,000 הוא מחיר טיוטה שלנו, שעדיין לא נבדק מול בתי חולים.
 
 הצורך בישראל, לפי מבקר המדינה, יולי 2024 [42]:
-- כ-18,400 מקרי שבץ ב-2020, ומחסור של 36% בנוירולוגים בבתי חולים (2024).
+- כ-18,400 מקרי שבץ חדשים ב-2020. ב-2024 היו רק 25 נוירולוגים מומחים לשבץ, מול 39 מומלצים: מחסור של 36%.
 - בשישה מתוך 11 מרכזי הצנתור יש מומחה אחד בלבד.
 - זמן ההעברה החציוני ממיון של בית חולים בלי צנתור לבית חולים עם צנתור היה 174–192 דקות, מול המלצה של 120.
 - כמחצית מהחולים שהועברו לצנתור ב-2019–2021 לא עברו אותו, בעיקר כי חלון הזמן נסגר.
@@ -89,7 +89,7 @@
 | מרכיב | ההחלטה שלנו |
 | --- | --- |
 | Product – מוצר | תוסף תוכנה שנועד לפעול לצד מערכת ההתראות הקיימת. הוא מדמה את כללי ההסלמה לפני ההפעלה ומציג את זמני אישור הקבלה ואת עומס ההודעות. |
-| Price – מחיר | מנוי שנתי של €15,000 לבית חולים ודמי הקמה חד־פעמיים של €5,000 (מחיר טיוטה). הורדנו מ-€40,000, כי במסמך של CMS על Viz.ai חישוב הדוגמה הוא $25,000 בשנה לבית חולים [51], ותוסף צריך לעלות פחות מהמוצר שעליו הוא יושב. לפי המודל שלנו, נקודת האיזון היא כ-49 דקות שנחסכות בשנה. בשיחות לקראת הפיילוט נבדוק נכונות לשלם ואת עלויות החיבור, ההדרכה והתמיכה השוטפת. |
+| Price – מחיר | מנוי שנתי של €15,000 לבית חולים ודמי הקמה חד־פעמיים של €5,000 (מחיר טיוטה). הורדנו מ-€40,000, כי במסמך של CMS על Viz.ai חישוב הדוגמה הוא $25,000 בשנה לבית חולים [51], ותוסף צריך לעלות פחות מהמוצר שעליו הוא יושב. לפי המודל שלנו, נקודת האיזון היא כ-49 דקות שנחסכות בשנה (כ-65 בשנה הראשונה, כולל דמי ההקמה). בשיחות לקראת הפיילוט נבדוק נכונות לשלם ואת עלויות החיבור, ההדרכה והתמיכה השוטפת. |
 | Place – הפצה | מכירה ישירה למרכזי צנתור והגעה לבתי חולים מפנים דרך המרכז שאליו הם מפנים. לאחר הפיילוט נבחן הפצה דרך ספקי תוכנה קלינית קיימים. |
 | Promotion – קידום | הדגמה על התראות סינתטיות. כשיהיו תוצאות מדודות מהפיילוט, נציג אותן למנהלי יחידות שבץ, לצוותי חדשנות ולקהלים מקצועיים. |
 | People – אנשים | איש קשר מטעמנו להטמעה ותמיכה, ומוביל קליני מטעם בית החולים לבדיקת הכללים ולהדרכת הצוות. |
@@ -193,13 +193,13 @@ We segment the market by each organization's role in the stroke pathway and how 
 | Segment | Measurable | Accessible | Potentially profitable | Actionable |
 | --- | --- | --- | --- | --- |
 | Thrombectomy centers (hubs) | Identify sites by thrombectomy capability. The Israeli State Comptroller's 2024 audit reported 11 centers [42]. | Approach stroke-unit leads and hospital innovation teams for a demo. | A subscription may cover integration and support if hospitals are willing to pay and onboarding costs are manageable. Israel alone is small: 11 × €15,000 = €165,000 a year. | Start with a simulation of the hub's on-call roster and escalation rules. |
-| Referring hospitals (spokes) | Use the pilot hub's referral roster to identify hospitals that transfer suspected stroke cases to it. In the US, 2,038 hospitals were certified as a primary stroke center or higher, including thrombectomy centers [41]. | Ask the hub to introduce us to its referring hospitals. | A shared deployment may lower onboarding costs. Check whether each spoke needs its own integration and support. The larger potential is abroad: 2,038 × €15,000 ≈ €30.6M a year (theoretical ceiling). | Extend the pilot to a referring hospital and test the alert handoff between hospitals. |
+| Referring hospitals (spokes) | Use the pilot hub's referral roster to identify hospitals that transfer suspected stroke cases to it. In the US, 2,038 hospitals were certified as a primary stroke center or higher between 2009 and 2022, including thrombectomy centers [41]. | Ask the hub to introduce us to its referring hospitals. | A shared deployment may lower onboarding costs. Check whether each spoke needs its own integration and support. The larger potential is abroad: 2,038 × €15,000 ≈ €30.6M a year (theoretical ceiling). | Extend the pilot to a referring hospital and test the alert handoff between hospitals. |
 | Hospital networks and public health bodies | Identify organizations able to sponsor a multi-site rollout and count the sites each could cover. | Approach network leadership through an existing hospital partner and identify the procurement route. | A multi-site agreement could spread implementation costs. Assess procurement, configuration, and support costs before quoting. | Use pilot results to propose a phased rollout across participating sites. |
 
 Our first target is an Israeli thrombectomy center with an existing digital alert workflow and a stroke lead willing to sponsor a pilot. This gives us a defined on-call workflow to simulate and a route to referring hospitals if the pilot demonstrates value. Israel is a market for proof, not a market big enough for profit. The €15,000 is our draft price and has not been tested with hospitals.
 
 **The need in Israel** (State Comptroller, July 2024 [42]):
-- About 18,400 stroke cases in 2020, and a 36% shortfall of hospital neurologists (2024).
+- About 18,400 new stroke cases in 2020. In 2024 there were only 25 neurologists specializing in stroke, against a recommended 39: a 36% shortfall.
 - Six of the 11 thrombectomy centers have only one specialist.
 - The median transfer time from the emergency department of a non-thrombectomy hospital to a thrombectomy hospital was 174–192 minutes, against a recommended 120.
 - About half of the patients transferred for thrombectomy in 2019–2021 did not get it, mainly because the time window closed.
@@ -237,7 +237,7 @@ It is not B2C, because the patient neither buys nor uses the product. It is not 
 | P | Our decision |
 | --- | --- |
 | Product | A software add-on designed to work alongside the hospital's existing alert system. It simulates on-call escalation rules before deployment and reports acknowledgment times and notification volume. |
-| Price | An annual hospital subscription of €15,000 plus a one-time setup fee of €5,000 (draft price). We lowered it from €40,000 because the worked example in the CMS document on Viz.ai uses $25,000 a year per hospital [51], and an add-on should cost less than the product it sits on. In our model, break-even is about 49 minutes saved a year. Validate willingness to pay and the cost of integration, training, and ongoing support during pilot discussions. |
+| Price | An annual hospital subscription of €15,000 plus a one-time setup fee of €5,000 (draft price). We lowered it from €40,000 because the worked example in the CMS document on Viz.ai uses $25,000 a year per hospital [51], and an add-on should cost less than the product it sits on. In our model, break-even is about 49 minutes saved a year (about 65 in the first year, including setup). Validate willingness to pay and the cost of integration, training, and ongoing support during pilot discussions. |
 | Place | Sell directly to thrombectomy centers, then reach referring hospitals through their hub. Explore distribution through existing clinical software vendors after the pilot. |
 | Promotion | Demonstrate the product with synthetic alerts. Share measured pilot results with stroke-unit leads, hospital innovation teams, and professional audiences when available. |
 | People | Assign an implementation and support contact on our side and a clinical lead at the hospital to review the rules and train staff. |
@@ -326,7 +326,7 @@ Numbers follow `docs/references.md`. New for this page: [38]-[56]. Vendor pages 
 Claude (Anthropic) read the lecture file, searched public sources and wrote this first draft on 14 Dec 2026. Each owner must check, correct and rewrite their part, then add a row to Appendix C.
 
 ## Open items
-- [x] Prices, market-size numbers and the Israeli evidence [42] restored in Cleo's sections 2, 3 and 5, in both languages (26 Dec 2026). Cleo: please check them
+- [x] Prices, market-size numbers and the Israeli evidence [42] restored in Cleo's sections 2, 3 and 5, in both languages (26 Dec 2026), then checked against the original sources [41], [42], [51] and our ROI model
 - [ ] Each owner checks their part (table at the top) and opens every source they present
 - [x] **Price:** lowered to €15,000 + €5,000 (16 Dec 2026); ROI file and business-model pages updated
 - [ ] Confirm with Viz.ai whether it escalates unanswered alerts (#11). Its homepage has a customer quote about "requiring responses within the app" [44]
