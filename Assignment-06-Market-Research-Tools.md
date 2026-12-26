@@ -1,6 +1,6 @@
 # Assignment 06: Market research tools (survey, interview, observation)
 
-**Lecture / file:** Market Analysis + "DebugMate" worked example (hypothetical)  ·  **Rubric:** 3.1  ·  **Due:** forum post  ·  **Status:** Drafted
+**Lecture / file:** Market Analysis + "DebugMate" worked example (hypothetical)  ·  **Rubric:** 3.1  ·  **Due:** forum post  ·  **Status:** Drafted; interim findings from published surveys added 26 Dec 2026, our own survey not run yet
 **Issues:** #14  ·  **Owner(s):** whole team
 
 ## What the lecturer asked
@@ -97,6 +97,50 @@ One page posted in the course forum with: the idea, the customer problem **witho
 
 </div>
 
+## Interim findings from published surveys (in Hebrew)
+
+<div dir="rtl">
+
+**ממצאי ביניים מסקרים שפורסמו (עד שיהיו תוצאות מהסקר שלנו)**
+
+עדיין לא הרצנו את הסקר שלנו. עד אז אנחנו נעזרים בשני סקרים שפורסמו בכתבי עת מדעיים. אלה לא התוצאות שלנו, והם לא מוכיחים או מפריכים את ההשערות שלנו.
+
+| סקר | מי ענה | ממצאים | הקשר אלינו |
+| --- | --- | --- | --- |
+| Kochis ואחרים, 2025 [58] | 243 אנשי צוות כירורגי בבית חולים אחד בארה"ב (סקר לפני ההתערבות) | כשהרופא האחראי לא ענה במצב קליני דחוף, 44% מהאחיות לא הרגישו בנוח לפנות לרופא הבכיר, ו-61% לא הרגישו בנוח לפנות למומחה. 95% מהמומחים דווקא רצו שיפנו אליהם | ההעברה לרופא הבא תלויה באדם שצריך להחליט לפנות. זה הפער שהסלמה לפי כללים מוסכמים נועדה לסגור |
+| O'Leary ואחרים, 2017 [59] | 620 רופאים ואנשי צוות בבתי חולים בארה"ב | ל-49% הזימונית הייתה הדרך העיקרית לקבל הודעות. רק 7.3% דיווחו על אפליקציה מאובטחת שרוב הצוות משתמש בה | לפי המחברים, זימונית בדרך כלל לא מאפשרת להשיב לשולח או להעביר את ההודעה הלאה |
+
+ממצא שלא תומך בנו: בסקר של 2017, 88.7% אמרו שעיכוב בקבלת הודעות טקסט קורה להם פחות מפעם בשבוע או אף פעם [59].
+
+מה עדיין לא ידוע (ולכן הסקר שלנו נחוץ):
+- השערה 1 (40%): שני הסקרים לא מדדו כמה התראות שבץ לא נענו תוך 10 דקות.
+- השערה 2 (60%): הם לא מדדו באיזה אחוז מהמקרים ההעברה ידנית.
+- שני הסקרים מארה"ב, לא על שבץ ולא מישראל. שיעור ההיענות ב-[59] היה 11%, והנתונים מ-2016.
+
+</div>
+
+## Interim findings from published surveys (in English)
+
+**We have not run our own survey yet.** Until we do, we use two surveys published in scientific journals. They are not our results, and they neither prove nor reject our hypotheses.
+
+| Survey | Who answered | Findings | What it means for us |
+| --- | --- | --- | --- |
+| Kochis *et al.*, 2025 [58] | 243 surgical staff at one US hospital (survey before the intervention) | When the responsible clinician did not respond in a time of clinical need, 44% of nurses felt uncomfortable escalating to the senior resident and 61% to the attending. Yet 95% of attendings wanted to be contacted | Reaching the next doctor depends on a person deciding to do it. That is the gap agreed escalation rules are meant to close |
+| O'Leary *et al.*, 2017 [59] | 620 hospital clinicians across the US | For 49%, a pager was the main way to receive messages. Only 7.3% reported a secure messaging app that most clinicians used | According to the authors, pagers typically don't allow a reply to the sender or forwarding |
+
+**A finding that does not support us:** in the 2017 survey, 88.7% said that delays in receiving text messages happened less than once a week or never [59].
+
+**What we still don't know, and why we need our own survey:**
+- **H1 (40%):** neither survey measured how many stroke alerts went unanswered for 10 minutes.
+- **H2 (60%):** neither measured how often the hand-over is done by hand.
+- Both are from the US, not about stroke and not from Israel. [59] had an 11% response rate, and its data are from 2016.
+
+**Sources**
+
+[58] M. A. Kochis, L. R. Franko, K. Swierzewski, A. Parmar, S. Algeri, and R. M. Gartland, "Development and implementation of paging and escalation guidelines to improve interprofessional communication on surgical units," *BMJ Open Qual.*, vol. 14, no. 2, Art. no. e002995, 2025, doi: 10.1136/bmjoq-2024-002995.
+
+[59] K. J. O'Leary *et al.*, "Hospital-based clinicians' use of technology for patient care-related communication: A national survey," *J. Hosp. Med.*, vol. 12, no. 7, pp. 530–535, 2017, doi: 10.12788/jhm.2767.
+
 ## Next step
 Once the forum post is approved: build the survey in Google Forms, run the interviews and the observation, and turn the results into the 3.1 slide for Midterm 2 (issue #14).
 
@@ -104,6 +148,7 @@ Once the forum post is approved: build the survey in Google Forms, run the inter
 Claude (Anthropic) drafted the plan from the lecture file and the example; the team reviewed it. Add a row to Appendix C.
 
 ## Open items
+- [ ] Run our own survey and replace the interim findings with our results (#14)
 - [ ] Team reviews the wording and the hypothesis thresholds
 - [ ] Post it in the course forum
 - [ ] Ethics approval before talking to real clinicians
